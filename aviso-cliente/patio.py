@@ -15,7 +15,7 @@ from datetime import datetime
 BASE = os.path.dirname(os.path.abspath(__file__))
 ESTADO = os.path.join(BASE, "..", "estado", "patio.json")
 
-STATUS = ["Agendado", "Diagnóstico", "Em cotação", "Aprovação", "Aguardando peças",
+STATUS = ["Não Autorizado", "Errado/Teste/cancelado", "Finalizado sem diagnóstico", "Peça/Serviço terceiro", "Agendado", "Diagnóstico", "Em cotação", "Aprovação", "Aguardando peças",
           "aguardando peças", "Em execução", "Finalizado", "Entregue"]
 
 # Mensagens por status NOVO (sem valores – valor só vai com o ok do Júnior)

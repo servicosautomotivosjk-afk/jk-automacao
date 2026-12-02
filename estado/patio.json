@@ -1,13 +1,6 @@
 {
-  "atualizado": "2026-12-02T17:57",
+  "atualizado": "2026-12-02T18:16",
   "carros": [
-    {
-      "os": "0000776/00",
-      "placa": "ASJ1B53",
-      "carro": "Ka 1.0",
-      "cliente": "KELY CRISTINA TABORDA DE LIMA",
-      "status": "Agendado"
-    },
     {
       "os": "0000775/00",
       "placa": "SGD6H34",
@@ -16,67 +9,32 @@
       "status": "Agendado"
     },
     {
-      "os": "0000774/00",
-      "placa": "HGX0F50",
-      "carro": "Polo Sedan Comfortline Total Flex",
-      "cliente": "Vanderson – Polo HGX0F50",
-      "status": "Diagnóstico"
-    },
-    {
-      "os": "0000772/00",
-      "placa": "AZE9C96",
-      "carro": "308 Griffe Thp 1.6 L 16V Dohc L4",
-      "cliente": "RAFAEL LUIS BERNAL",
-      "status": "Agendado"
-    },
-    {
       "os": "0000773/00",
       "placa": "EOP4H22",
-      "carro": "Compass Limited 2.0 Turbo",
+      "carro": "Compass Limited",
       "cliente": "RODRIGO FLORENCIO DE CARVALHO",
       "status": "Em cotação"
     },
     {
-      "os": "0000771/00",
-      "placa": "PMV1515",
-      "carro": "Q3 2.0 Tfsi Attraction Quattro S-Tronic",
-      "cliente": "ANTONELLA BOSSONI BRUNETTO",
-      "status": "Diagnóstico"
+      "os": "0000772/00",
+      "placa": "AZE9C96",
+      "carro": "308 Griffe",
+      "cliente": "RAFAEL LUIS BERNAL",
+      "status": "Aprovação"
     },
     {
       "os": "0000769/00",
       "placa": "SFE7C77",
-      "carro": "Xc60 T8 Ultimate Dark",
+      "carro": "Xc60 T8",
       "cliente": "7 7 7 CONSULTORIA EMPRESARIAL LTDA",
-      "status": "Agendado"
-    },
-    {
-      "os": "0000768/00",
-      "placa": "BBI2J85",
-      "carro": "T5 1.5 Jet Flex Mt",
-      "cliente": "Cliente JAC BBI2J85",
-      "status": "Diagnóstico"
+      "status": "Aprovação"
     },
     {
       "os": "0000747/00",
       "placa": "PSA2A02",
-      "carro": "Grand Cherokee Crd 3.0 Limited",
+      "carro": "Grand Cherokee",
       "cliente": "JOAO EDSON VAZ",
-      "status": "Diagnóstico"
-    },
-    {
-      "os": "0000756/00",
-      "placa": "AWI7G12",
-      "carro": "Sandero Stepway",
-      "cliente": "Cliente Sandero AWI7G12",
-      "status": "Finalizado"
-    },
-    {
-      "os": "0000749/00",
-      "placa": "KXE4A78",
-      "carro": "3008",
-      "cliente": "EMERSON",
-      "status": "Diagnóstico"
+      "status": "Aprovação"
     },
     {
       "os": "0000739/00",
@@ -86,32 +44,11 @@
       "status": "aguardando peças"
     },
     {
-      "os": "0000728/00",
-      "placa": "",
-      "carro": "- CRUZE",
-      "cliente": "Cliente 728",
-      "status": "Finalizado"
-    },
-    {
-      "os": "0000731/00",
-      "placa": "AQA3A08",
-      "carro": "3008",
-      "cliente": "EDISON",
-      "status": "Em cotação"
-    },
-    {
       "os": "0000724/00",
       "placa": "BDP1A17",
       "carro": "Compass",
       "cliente": "JUNIOR",
       "status": "aguardando peças"
-    },
-    {
-      "os": "0000699/00",
-      "placa": "RUF8H80",
-      "carro": "2008",
-      "cliente": "TIGER",
-      "status": "Em execução"
     },
     {
       "os": "0000666/00",
@@ -126,6 +63,132 @@
       "carro": "Bmw 750I",
       "cliente": "ASSIS",
       "status": "aguardando peças"
+    },
+    {
+      "os": "0000453/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "aguardando peças"
+    },
+    {
+      "os": "0000091/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "aguardando peças"
+    },
+    {
+      "os": "0000093/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "aguardando peças"
+    },
+    {
+      "os": "0000774/00",
+      "placa": "HGX0F50",
+      "carro": "Polo Sedan",
+      "cliente": "Vanderson – Polo HGX0F50",
+      "status": "Em execução"
+    },
+    {
+      "os": "0000749/00",
+      "placa": "KXE4A78",
+      "carro": "3008",
+      "cliente": "EMERSON",
+      "status": "Em execução"
+    },
+    {
+      "os": "0000731/00",
+      "placa": "AQA3A08",
+      "carro": "3008",
+      "cliente": "EDISON",
+      "status": "Finalizado"
+    },
+    {
+      "os": "0000571/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "Finalizado sem diagnóstico"
+    },
+    {
+      "os": "0000771/00",
+      "placa": "PMV1515",
+      "carro": "Q3 2.0",
+      "cliente": "ANTONELLA BOSSONI BRUNETTO",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000768/00",
+      "placa": "BBI2J85",
+      "carro": "T5 1.5",
+      "cliente": "Cliente JAC BBI2J85",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000740/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000634/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000579/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000577/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000342/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000267/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000253/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000742/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "Errado/Teste/cancelado"
+    },
+    {
+      "os": "0000248/00",
+      "placa": "",
+      "carro": "-",
+      "cliente": "-",
+      "status": "Errado/Teste/cancelado"
     }
   ]
 }
