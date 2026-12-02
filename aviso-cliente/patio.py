@@ -25,6 +25,7 @@ MENSAGENS = {
     "Em execução": "*Ester – Atendimento JK:* Olá, {nome}! Boa notícia: o serviço do seu {carro} (placa {placa}) já está *em execução* pela nossa equipe. Te avisamos assim que estiver pronto.",
     "Finalizado": "*Ester – Atendimento JK:* Olá, {nome}! Seu {carro} (placa {placa}) está *pronto*! ✅ Pode vir retirar de segunda a sexta, das 8h às 12h e das 13h30 às 18h, na Rua Domingos Fernandes Maia, 204 – Bairro Alto. Qual horário fica melhor para você?",
 }
+MENSAGENS["Em teste"] = "*Ester – Atendimento JK:* Olá, {nome}! O serviço do seu {carro} (placa {placa}) foi concluído e agora o carro está *em teste* com a nossa equipe, para garantir que ficou tudo certo. Assim que liberarmos, te avisamos para a retirada."
 MENSAGENS["aguardando peças"] = MENSAGENS["Aguardando peças"]
 
 
