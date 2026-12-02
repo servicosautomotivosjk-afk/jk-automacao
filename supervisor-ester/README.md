@@ -6,7 +6,7 @@ A IA do LetsBot continua dando a resposta imediata. A **Ester (Claude)** supervi
 ## O que ela procura
 | Alerta | O que é |
 |---|---|
-| `cliente_sem_resposta` | cliente escreveu e ninguém respondeu há mais de 20 min (horário comercial) |
+| `cliente_sem_resposta` | cliente escreveu e ninguém respondeu há mais de 5 min (horário comercial) |
 | `frase_robo` | IA usou frase proibida ("pessoal responsável", "recebeu seu pedido", "vai entrar em contato"…) |
 | `duplicada` | duas respostas da Ester em menos de 3 min |
 | `por_cima_do_junior` | IA respondeu até 60 min depois (ou no mesmo minuto) que o Júnior/Kamila |

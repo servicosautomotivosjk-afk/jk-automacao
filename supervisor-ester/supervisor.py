@@ -15,7 +15,7 @@ FMT = "%Y-%m-%d %H:%M:%S"
 ASSINATURAS = ("*Ester – Atendimento JK:*", "*Carla – Compras JK:*", "*Fernanda – Financeiro JK:*", "*Marina – Marketing JK:*")
 PROIBIDAS = ["pessoal responsável", "recebeu seu pedido", "vai entrar em contato", "vão entrar em contato",
              "reforcei seu recado", "vou encaminhar", "encaminhei", "setor responsável", "vão falar com você"]
-SEM_RESPOSTA_MIN = 20      # cliente esperando há mais que isso (horário comercial)
+SEM_RESPOSTA_MIN = 5       # cliente esperando há mais que isso (horário comercial) – Jr 02/12: 20 min é muito
 DUPLICADA_MIN = 3          # duas respostas da IA/Ester em menos de 3 min
 POR_CIMA_MIN = 60          # IA respondeu até 60 min depois do Júnior/Kamila
 
