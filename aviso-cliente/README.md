@@ -10,7 +10,7 @@ Quando o status de um carro muda no **pátio do Ultra Car**, o cliente recebe um
 | Em execução | serviço em andamento |
 | Finalizado | pronto para retirada (horário + endereço, **sem valor**) |
 
-Agendado, Em cotação, Aprovação, Entregue e Não autorizado **não** geram aviso (já são tratados pela Ester/Júnior).
+Agendado, Em cotação, Aprovação, **Em teste**, Entregue e Não autorizado **não** geram aviso (já são tratados pela Ester/Júnior).
 
 ## Como a rodada roda (a cada 1 h, seg–sex 8h–18h, Chrome do PC da oficina)
 1. Abrir `https://sistema3.ultracar.com.br/app/parking/list` (login salvo → só "Entrar").
@@ -28,3 +28,6 @@ Agendado, Em cotação, Aprovação, Entregue e Não autorizado **não** geram a
    - conferir `get_message_status`.
 5. Depois de enviar, rodar de novo com `--gravar` e fazer commit/push do `estado/patio.json`.
 6. 1 linha no quadro do dia: "[Aviso automático hh:mm] enviados: O.S. X (status) …". Nada mudou → silêncio.
+
+## Em teste (Júnior 02/12)
+Carro rodando em teste NÃO recebe aviso nenhum – só quando o Júnior passar para **Finalizado** o cliente recebe "pronto para retirada".
