@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T18:16",
+  "atualizado": "2026-12-03T15:35",
   "carros": [
     {
       "os": "0000775/00",
@@ -9,11 +9,11 @@
       "status": "Agendado"
     },
     {
-      "os": "0000773/00",
-      "placa": "EOP4H22",
-      "carro": "Compass Limited",
-      "cliente": "RODRIGO FLORENCIO DE CARVALHO",
-      "status": "Em cotação"
+      "os": "0000774/00",
+      "placa": "HGX0F50",
+      "carro": "Polo Sedan",
+      "cliente": "Vanderson – Polo HGX0F50",
+      "status": "Em execução"
     },
     {
       "os": "0000772/00",
@@ -23,95 +23,11 @@
       "status": "Aprovação"
     },
     {
-      "os": "0000769/00",
-      "placa": "SFE7C77",
-      "carro": "Xc60 T8",
-      "cliente": "7 7 7 CONSULTORIA EMPRESARIAL LTDA",
-      "status": "Aprovação"
-    },
-    {
-      "os": "0000747/00",
-      "placa": "PSA2A02",
-      "carro": "Grand Cherokee",
-      "cliente": "JOAO EDSON VAZ",
-      "status": "Aprovação"
-    },
-    {
-      "os": "0000739/00",
-      "placa": "OOE7I19",
-      "carro": "Fusion Hybrid",
-      "cliente": "DIONATAN",
-      "status": "aguardando peças"
-    },
-    {
-      "os": "0000724/00",
-      "placa": "BDP1A17",
-      "carro": "Compass",
-      "cliente": "JUNIOR",
-      "status": "aguardando peças"
-    },
-    {
-      "os": "0000666/00",
-      "placa": "BBV2606",
-      "carro": "Journey",
-      "cliente": "JOESIO",
-      "status": "aguardando peças"
-    },
-    {
-      "os": "0000656/00",
-      "placa": "AMG0A09",
-      "carro": "Bmw 750I",
-      "cliente": "ASSIS",
-      "status": "aguardando peças"
-    },
-    {
-      "os": "0000453/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
-      "status": "aguardando peças"
-    },
-    {
-      "os": "0000091/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
-      "status": "aguardando peças"
-    },
-    {
-      "os": "0000093/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
-      "status": "aguardando peças"
-    },
-    {
-      "os": "0000774/00",
-      "placa": "HGX0F50",
-      "carro": "Polo Sedan",
-      "cliente": "Vanderson – Polo HGX0F50",
-      "status": "Em execução"
-    },
-    {
-      "os": "0000749/00",
-      "placa": "KXE4A78",
-      "carro": "3008",
-      "cliente": "EMERSON",
-      "status": "Em execução"
-    },
-    {
-      "os": "0000731/00",
-      "placa": "AQA3A08",
-      "carro": "3008",
-      "cliente": "EDISON",
-      "status": "Em teste"
-    },
-    {
-      "os": "0000571/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
-      "status": "Finalizado sem diagnóstico"
+      "os": "0000773/00",
+      "placa": "EOP4H22",
+      "carro": "Compass Limited",
+      "cliente": "RODRIGO FLORENCIO DE CARVALHO",
+      "status": "Em cotação"
     },
     {
       "os": "0000771/00",
@@ -121,6 +37,13 @@
       "status": "Não Autorizado"
     },
     {
+      "os": "0000769/00",
+      "placa": "SFE7C77",
+      "carro": "Xc60 T8",
+      "cliente": "7 7 7 CONSULTORIA EMPRESARIAL LTDA",
+      "status": "Aprovação"
+    },
+    {
       "os": "0000768/00",
       "placa": "BBI2J85",
       "carro": "T5 1.5",
@@ -128,67 +51,235 @@
       "status": "Não Autorizado"
     },
     {
+      "os": "0000747/00",
+      "placa": "PSA2A02",
+      "carro": "Grand Cherokee",
+      "cliente": "JOAO EDSON VAZ",
+      "status": "Aprovação"
+    },
+    {
       "os": "0000740/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
+      "placa": "AWP5A02",
+      "carro": "Hb20 Premium",
+      "cliente": "CELIO ROBERT DE PAULA TOZZINI",
       "status": "Não Autorizado"
     },
     {
+      "os": "0000749/00",
+      "placa": "KXE4A78",
+      "carro": "3008 Griffe",
+      "cliente": "EMERSON GOMES DE LACERDA WERNECK JUNIOR",
+      "status": "Em execução"
+    },
+    {
+      "os": "0000742/00",
+      "placa": "AXE9661",
+      "carro": "Master Furgão",
+      "cliente": "SUPERMERCADO VILAGGE PAULISTA LTDA",
+      "status": "Errado/Teste/cancelado"
+    },
+    {
+      "os": "0000739/00",
+      "placa": "OOE7I19",
+      "carro": "Fusion Hybrid",
+      "cliente": "DIONATAN LACERDA",
+      "status": "aguardando peças"
+    },
+    {
+      "os": "0000731/00",
+      "placa": "AQA3A08",
+      "carro": "3008 Griffe",
+      "cliente": "EDISON FOLTRAN POMBO NETO",
+      "status": "Em teste"
+    },
+    {
+      "os": "0000724/00",
+      "placa": "BDP1A17",
+      "carro": "Compass Sport",
+      "cliente": "ROSILDO JUNIOR DE ALMEIDA",
+      "status": "aguardando peças"
+    },
+    {
+      "os": "0000666/00",
+      "placa": "BBV2606",
+      "carro": "Journey Rt",
+      "cliente": "JOESIO DE MEIRELLES SIQUEIRA",
+      "status": "aguardando peças"
+    },
+    {
+      "os": "0000656/00",
+      "placa": "AMG0A09",
+      "carro": "Serie 7",
+      "cliente": "ASSIS GURGACZ NETO",
+      "status": "aguardando peças"
+    },
+    {
       "os": "0000634/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
+      "placa": "MKR3A90",
+      "carro": "500 Lounge",
+      "cliente": "WENGRAT COMERCIO DE VEICULOS LTDA",
       "status": "Não Autorizado"
     },
     {
       "os": "0000579/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
+      "placa": "BEG2J67",
+      "carro": "Compass S",
+      "cliente": "JOAO FURTADO FILHO",
       "status": "Não Autorizado"
     },
     {
       "os": "0000577/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
+      "placa": "AGI5B76",
+      "carro": "Ranger Xl",
+      "cliente": "ELTON ROGERS DE OLIVEIRA",
       "status": "Não Autorizado"
     },
     {
+      "os": "0000571/00",
+      "placa": "PSA2A02",
+      "carro": "Grand Cherokee",
+      "cliente": "JOAO EDSON VAZ",
+      "status": "Finalizado sem diagnóstico"
+    },
+    {
+      "os": "0000453/00",
+      "placa": "LNK1640",
+      "carro": "Serie 3",
+      "cliente": "ANDRE TANAKA MARTINS",
+      "status": "aguardando peças"
+    },
+    {
       "os": "0000342/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
+      "placa": "AQJ0E66",
+      "carro": "Celta Super",
+      "cliente": "BRUNO LOPES MOLETA",
       "status": "Não Autorizado"
     },
     {
       "os": "0000267/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
+      "placa": "AOY4C29",
+      "carro": "Ka Gl",
+      "cliente": "CRISTIAN CIRINO",
       "status": "Não Autorizado"
     },
     {
       "os": "0000253/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
+      "placa": "ISF2D57",
+      "carro": "Megane Grand",
+      "cliente": "RODRIGO RIBEIRO DIAS",
       "status": "Não Autorizado"
     },
     {
-      "os": "0000742/00",
-      "placa": "",
-      "carro": "-",
-      "cliente": "-",
+      "os": "0000248/00",
+      "placa": "BDP1A17",
+      "carro": "Compass Sport",
+      "cliente": "NINA PAOLA BERTOLLO ARRUDA",
       "status": "Errado/Teste/cancelado"
     },
     {
-      "os": "0000248/00",
+      "os": "0000249/00",
+      "placa": "ARW3H52",
+      "carro": "Fox Novo",
+      "cliente": "DORVALINA LUNARDI PIRES",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000196/00",
+      "placa": "BAI4873",
+      "carro": "Fiorino Furgão",
+      "cliente": "CLAUDETE TEMCHENA DOS SANTOS",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000194/00",
+      "placa": "AXN6J99",
+      "carro": "Xc90 T6",
+      "cliente": "EUCATUR-EMPRESA UNIAO CASCAVEL DE TRANSPORTES E TURISMO LTDA",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000175/00",
+      "placa": "AYZ4E78",
+      "carro": "Ranger C.Cab",
+      "cliente": "VISUAL",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000172/00",
+      "placa": "MEP2C24",
+      "carro": "Scenic Expression",
+      "cliente": "ROMILDO GUEDES DA SILVA",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000166/00",
+      "placa": "LQX8F86",
+      "carro": "Cr-V Exl",
+      "cliente": "ANDRE HENRIQUE DAMBROSO",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000142/00",
       "placa": "",
-      "carro": "-",
-      "cliente": "-",
-      "status": "Errado/Teste/cancelado"
+      "carro": "Sem veículo",
+      "cliente": "ELEOTILCE DE SOUZA",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000137/00",
+      "placa": "QUO1F94",
+      "carro": "Sr/Irmãos Clara",
+      "cliente": "ELIAS DIAS DE ARAUJO",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000130/00",
+      "placa": "MFH7E11",
+      "carro": "Meriva Joy",
+      "cliente": "JANDERSON",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000127/00",
+      "placa": "AMG8746",
+      "carro": "Galego Gol",
+      "cliente": "LUCAS DE AMORIM",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000125/00",
+      "placa": "AYD7D43",
+      "carro": "Sandero Stepway",
+      "cliente": "ELIEZER VANDER BROCK",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000112/00",
+      "placa": "QOF0B84",
+      "carro": "Hb20 Comfort",
+      "cliente": "FERNANDO CUNHA",
+      "status": "Não Autorizado"
+    },
+    {
+      "os": "0000091/00",
+      "placa": "AJE0012",
+      "carro": "Blazer Executive",
+      "cliente": "LUIS FERNANDO BELLEI",
+      "status": "aguardando peças"
+    },
+    {
+      "os": "0000093/00",
+      "placa": "JJW2A43",
+      "carro": "X6 M",
+      "cliente": "ARI DE ALMEIDA",
+      "status": "aguardando peças"
+    },
+    {
+      "os": "0000034/00",
+      "placa": "AJQ1273",
+      "carro": "Twingo Mpi",
+      "cliente": "ANTONIO CESAR LOURENCO",
+      "status": "Diagnóstico"
     }
   ]
 }
