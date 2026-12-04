@@ -6,7 +6,8 @@ sem mexer no caixa do dia nem na conciliação centavo a centavo (UC = extrato M
 1. Conta de NOVEMBRO/2026 em diante -> achar o Pix/cartão no extrato do Mercado Pago
    e dar baixa na conta "Mercado Pago", com a DATA e o VALOR reais.
 2. Conta ANTIGA (vencimento até 31/10/2026) -> baixa na conta bancária separada
-   "AJUSTE – BAIXAS ANTIGAS", com data = vencimento da parcela.
+   "ASAAS 9999/99999-9 – AJUSTE - BAIXAS ANTIGAS (ate 31/10/26)", data 16/10/2026
+   (dia antes da janela do DRE; "Liquidar múltiplos" aceita uma data só). Feito 04/12: 57 a receber, R$ 106.373,33.
    Nunca com a data de hoje e nunca na conta MP.
 3. A receber de verdade (04/12): só Lucas Belvão (570/01, R$ 484,25) e Andrei (569/01, R$ 805,63).
    Fora até o Júnior decidir: débito do Jean (562/01) e parcelas que ainda vão vencer.
