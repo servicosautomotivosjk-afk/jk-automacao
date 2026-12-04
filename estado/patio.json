@@ -1,13 +1,6 @@
 {
-  "atualizado": "2026-12-03T15:35",
+  "atualizado": "2026-12-04T07:34",
   "carros": [
-    {
-      "os": "0000775/00",
-      "placa": "SGD6H34",
-      "carro": "Fastback Audace",
-      "cliente": "BLAS AGUSTIN TORRES ARAUJO",
-      "status": "Agendado"
-    },
     {
       "os": "0000774/00",
       "placa": "HGX0F50",
@@ -20,7 +13,7 @@
       "placa": "AZE9C96",
       "carro": "308 Griffe",
       "cliente": "RAFAEL LUIS BERNAL",
-      "status": "Aprovação"
+      "status": "Em teste"
     },
     {
       "os": "0000773/00",
@@ -83,7 +76,7 @@
       "placa": "OOE7I19",
       "carro": "Fusion Hybrid",
       "cliente": "DIONATAN LACERDA",
-      "status": "aguardando peças"
+      "status": "Em teste"
     },
     {
       "os": "0000731/00",
@@ -154,132 +147,6 @@
       "carro": "Celta Super",
       "cliente": "BRUNO LOPES MOLETA",
       "status": "Não Autorizado"
-    },
-    {
-      "os": "0000267/00",
-      "placa": "AOY4C29",
-      "carro": "Ka Gl",
-      "cliente": "CRISTIAN CIRINO",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000253/00",
-      "placa": "ISF2D57",
-      "carro": "Megane Grand",
-      "cliente": "RODRIGO RIBEIRO DIAS",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000248/00",
-      "placa": "BDP1A17",
-      "carro": "Compass Sport",
-      "cliente": "NINA PAOLA BERTOLLO ARRUDA",
-      "status": "Errado/Teste/cancelado"
-    },
-    {
-      "os": "0000249/00",
-      "placa": "ARW3H52",
-      "carro": "Fox Novo",
-      "cliente": "DORVALINA LUNARDI PIRES",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000196/00",
-      "placa": "BAI4873",
-      "carro": "Fiorino Furgão",
-      "cliente": "CLAUDETE TEMCHENA DOS SANTOS",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000194/00",
-      "placa": "AXN6J99",
-      "carro": "Xc90 T6",
-      "cliente": "EUCATUR-EMPRESA UNIAO CASCAVEL DE TRANSPORTES E TURISMO LTDA",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000175/00",
-      "placa": "AYZ4E78",
-      "carro": "Ranger C.Cab",
-      "cliente": "VISUAL",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000172/00",
-      "placa": "MEP2C24",
-      "carro": "Scenic Expression",
-      "cliente": "ROMILDO GUEDES DA SILVA",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000166/00",
-      "placa": "LQX8F86",
-      "carro": "Cr-V Exl",
-      "cliente": "ANDRE HENRIQUE DAMBROSO",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000142/00",
-      "placa": "",
-      "carro": "Sem veículo",
-      "cliente": "ELEOTILCE DE SOUZA",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000137/00",
-      "placa": "QUO1F94",
-      "carro": "Sr/Irmãos Clara",
-      "cliente": "ELIAS DIAS DE ARAUJO",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000130/00",
-      "placa": "MFH7E11",
-      "carro": "Meriva Joy",
-      "cliente": "JANDERSON",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000127/00",
-      "placa": "AMG8746",
-      "carro": "Galego Gol",
-      "cliente": "LUCAS DE AMORIM",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000125/00",
-      "placa": "AYD7D43",
-      "carro": "Sandero Stepway",
-      "cliente": "ELIEZER VANDER BROCK",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000112/00",
-      "placa": "QOF0B84",
-      "carro": "Hb20 Comfort",
-      "cliente": "FERNANDO CUNHA",
-      "status": "Não Autorizado"
-    },
-    {
-      "os": "0000091/00",
-      "placa": "AJE0012",
-      "carro": "Blazer Executive",
-      "cliente": "LUIS FERNANDO BELLEI",
-      "status": "aguardando peças"
-    },
-    {
-      "os": "0000093/00",
-      "placa": "JJW2A43",
-      "carro": "X6 M",
-      "cliente": "ARI DE ALMEIDA",
-      "status": "aguardando peças"
-    },
-    {
-      "os": "0000034/00",
-      "placa": "AJQ1273",
-      "carro": "Twingo Mpi",
-      "cliente": "ANTONIO CESAR LOURENCO",
-      "status": "Diagnóstico"
     }
   ]
 }
