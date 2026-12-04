@@ -1,0 +1,42 @@
+ARTIGO DO BLOG – SEMANA 30/11 a 05/12 (prévia para aprovação do Júnior)
+Data limite de postagem: SÁBADO 05/12/2026
+Categoria: Blog · Palavra-chave (Yoast): "corrente de comando 3008 THP"
+
+TÍTULO
+Peugeot 3008 THP: abrimos o motor e mostramos o que encontramos
+
+INTRODUÇÃO
+O Peugeot 3008 1.6 THP é um carro gostoso de dirigir, mas o motor turbo pede cuidado com o óleo. Esta semana recebemos aqui na JK um 3008 com vazamento de óleo. Para fazer o reparo do jeito certo, o motor foi removido e desmontado – e, como sempre, mostramos tudo ao cliente antes de qualquer troca.
+
+[VÍDEO DO YOUTUBE INCORPORADO: https://youtu.be/X1g8Th3rt-Y]
+
+O QUE ENCONTRAMOS
+1. Borra de óleo no cárter e na região do comando variável. A borra é o óleo que perdeu as propriedades e virou uma pasta; ela entope passagens e acelera o desgaste.
+   [FOTO: cárter com borra]
+2. Válvula solenoide do comando variável (VVT) suja. É ela que controla o ponto do comando; com borra, o motor pode perder desempenho e acender a luz da injeção.
+   [FOTO: solenoide na mão do mecânico]
+3. Guias da corrente de comando desgastadas e quebradas. Com as guias gastas, a corrente trabalha folgada, faz barulho e, no limite, pode pular dente – o que causa um estrago bem maior no motor.
+   [FOTO: guia quebrada]
+4. Parte baixa conferida: virabrequim e bronzinas foram inspecionados um a um. As bronzinas de biela estavam em bom estado e foram mantidas – não trocamos o que não precisa.
+5. Outros pontos: carcaça da válvula termostática (ponto comum de vazamento no THP) e turbina também foram inspecionadas.
+
+A SOLUÇÃO
+Kit de corrente de comando novo, limpeza completa da borra e montagem conferida peça por peça – tudo explicado e aprovado pelo cliente antes de começar.
+
+DICA JK: COMO EVITAR ESSE PROBLEMA NO SEU THP
+• Use o óleo com a especificação certa para o motor THP (não qualquer óleo).
+• Respeite o prazo de troca – em uso urbano e pesado, troque antes do limite do manual.
+• Barulho de "chocalho" na partida a frio é sinal de alerta para a corrente: traga para avaliar logo.
+• Luz da injeção acesa + perda de força pode ser o comando variável: o diagnóstico com scanner confirma.
+
+NA JK É ASSIM
+A gente mostra o defeito, explica e só faz com a sua aprovação. Somos especialistas em câmbio automático, injeção eletrônica, diagnóstico com scanner, ar-condicionado e motor.
+
+📍 Rua Domingos Fernandes Maia, 204 – Bairro Alto, Curitiba/PR
+📲 Fale com a gente pelo WhatsApp: (41) 3206-7765
+
+---
+SEO (Yoast)
+Título SEO: Peugeot 3008 THP: corrente de comando e borra de óleo | JK Oficina
+Meta descrição: Abrimos o motor de um Peugeot 3008 THP com vazamento de óleo: borra, VVT sujo e guias da corrente quebradas. Veja o vídeo e saiba como evitar.
+Fotos: tiradas do vídeo do Jean (sem placa e sem rosto).
