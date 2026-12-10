@@ -1,0 +1,20 @@
+{"brand":"brand","titulo":"PEUGEOT 3008 THP","subtitulo":"Motor aberto na JK: o que encontramos dentro do motor",
+"blocos":[
+{"tipo":"card","titulo":"O PROBLEMA","texto":"O 3008 chegou com vazamento de óleo. Para fazer o reparo certo, o motor foi removido e desmontado.","dur":5},
+{"tipo":"clip","arquivo":"media/1118074187728039.mp4","inicio":0,"dur":6,"etapa":"DESMONTAGEM","texto":"Motor 1.6 THP fora do carro, pronto para ser aberto"},
+{"tipo":"clip","arquivo":"media/1118074187728039.mp4","inicio":20,"dur":6,"etapa":"DESMONTAGEM","texto":"Cada peça é retirada e inspecionada"},
+{"tipo":"clip","arquivo":"media/4566501720228555.mp4","inicio":0,"dur":8,"etapa":"O QUE ENCONTRAMOS","texto":"Cárter com borra de óleo acumulada"},
+{"tipo":"clip","arquivo":"media/4566501720228555.mp4","inicio":22,"dur":8,"etapa":"O QUE ENCONTRAMOS","texto":"Borra também na região do comando variável"},
+{"tipo":"clip","arquivo":"media/972852865627153.mp4","inicio":8,"dur":10,"etapa":"O QUE ENCONTRAMOS","texto":"Válvula solenoide do comando variável (VVT) suja de borra"},
+{"tipo":"clip","arquivo":"media/1467909568032976.mp4","inicio":0,"dur":8,"etapa":"CORRENTE DE COMANDO","texto":"Corrente de comando e guias"},
+{"tipo":"clip","arquivo":"media/1467909568032976.mp4","inicio":11,"dur":15,"etapa":"CORRENTE DE COMANDO","texto":"Guias da corrente desgastadas e quebradas"},
+{"tipo":"clip","arquivo":"media/1467909568032976.mp4","inicio":52,"dur":10,"etapa":"CORRENTE DE COMANDO","texto":"Engrenagens e corrente conferidas no cabeçote"},
+{"tipo":"clip","arquivo":"media/4632748666943884.mp4","inicio":12,"dur":10,"etapa":"PARTE BAIXA","texto":"Virabrequim e bronzinas conferidos um a um"},
+{"tipo":"clip","arquivo":"media/4632748666943884.mp4","inicio":48,"dur":12,"etapa":"PARTE BAIXA","texto":"Bronzinas de biela em bom estado: foram mantidas"},
+{"tipo":"clip","arquivo":"media/1118074187728039.mp4","inicio":133,"dur":10,"etapa":"OUTROS PONTOS","texto":"Carcaça da válvula termostática – ponto comum de vazamento no THP"},
+{"tipo":"clip","arquivo":"media/1118074187728039.mp4","inicio":243,"dur":10,"etapa":"OUTROS PONTOS","texto":"Turbina inspecionada"},
+{"tipo":"card","titulo":"A SOLUÇÃO","texto":"Kit de corrente novo, limpeza completa da borra e montagem conferida peça por peça – tudo mostrado e aprovado pelo cliente antes.","dur":6},
+{"tipo":"card","titulo":"DICA JK","texto":"No motor THP, usar o óleo certo e trocar no prazo evita borra e o desgaste da corrente de comando.","dur":6}
+],
+"outro":"A gente mostra o defeito, explica e só faz com sua aprovação.",
+"musica":"musica01.m4a"}
