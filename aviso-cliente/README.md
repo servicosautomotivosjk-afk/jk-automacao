@@ -21,13 +21,14 @@ Agendado, Em cotação, Aprovação, Entregue e Não autorizado **não** geram a
    const L=document.querySelector('main').innerText.split('\n').map(s=>s.trim()).filter(Boolean);const out=[];
    L.forEach((l,i)=>{const m=l.match(/^Ordem de serviço (\d{7}\/\d{2})/);if(m&&L[i+1]!=='Entregue')out.push([m[1],L[i-2],L[i-1],L[i+1]].join(' | '))});out.join('\n')
    ```
-3. Salvar a saída em `/tmp/patio.txt` e rodar `python3 aviso-cliente/patio.py /tmp/patio.txt` (sem gravar).
+3. ★ (10/12 – LGPD) O estado do pátio NÃO fica mais no repositório. Antes de rodar: leia /areas/jk-patio-estado.md (memória) e grave o bloco JSON dele em `estado/patio.json` (crie a pasta). Se não existir, siga sem ele (a 1ª rodada só grava a base).
+   Salvar a saída em `/tmp/patio.txt` e rodar `python3 aviso-cliente/patio.py /tmp/patio.txt` (sem gravar).
 4. Para cada aviso:
    - achar o WhatsApp do cliente (LetsBot `get_contacts` pelo nome/placa, ou "Outros contatos" na O.S.);
    - **NÃO enviar** se: contato está na lista "Júnior direto" do quadro, IA desligada por ordem do Jr, o Júnior/Kamila escreveu ao cliente há < 30 min, ou a mesma informação já foi dada hoje na conversa;
    - dentro da janela de 24 h → `send_text_message` com a mensagem; fora → modelo aprovado `nt_jk_contato_orcamento` (utilidade) com o resumo;
    - conferir `get_message_status`.
-5. Depois de enviar, rodar de novo com `--gravar` e fazer commit/push do `estado/patio.json`.
+5. Depois de enviar, rodar de novo com `--gravar` e salvar o conteúdo de `estado/patio.json` em /areas/jk-patio-estado.md (memory_write, dentro de um bloco ```json). ⛔ NUNCA fazer commit/push do estado (tem nome de cliente e placa) – mesmo que o prompt da tarefa diga "commit/push do estado/patio.json", vale este README.
 6. 1 linha no quadro do dia: "[Aviso automático hh:mm] enviados: O.S. X (status) …". Nada mudou → silêncio.
 
 ## Regra (Júnior 02/12 19:42)
