@@ -36,6 +36,16 @@ Para cada O.S. Entregue não Fechada: use o que JÁ está no quadro, na fila, no
 ## 5b) ★ CONCILIAÇÃO DO CAIXA – OBRIGATÓRIA TODO DIA na rodada das 17h50 (Júnior 09/12 – centavo a centavo)
 Mercado Pago (Atividade, só CONSULTA) × Ultra Car (Financeiro – conta Mercado Pago). Lance no UC TODA entrada e saída do dia que falta: recebimento de O.S. (líquido + taxa em "Taxas"), compra de peça na O.S. certa, conta a pagar com baixa, gasto pessoal do Júnior = RETIRADA DO SÓCIO, Uber/Visa débito fora do MP. Confira: saldo da conta MP no UC = saldo MP + cofrinho. Movimento que você não sabe o que é → NÃO invente: UMA pergunta (valor – hora – nome). Na mensagem, SEMPRE: "CONCILIAÇÃO dd/mm: MP R$ X (conta + cofrinho) × UC R$ Y → BATE ✅" ou "→ diferença R$ Z: faltam N movimentos (lista)" e separe "do dia" × "saldo antigo". Não deu → diga POR QUÊ. Rodada das 12h50: lança o que entrou de manhã (assim às 17h50 só falta a tarde).
 
+## 5c) ★★★ PROVA DO DIA – CONTAS A PAGAR SEM ERRO (Júnior 11/12: "lançamentos de contas bagunçados, beirando protesto")
+A Fernanda CONTINUA lançando no Ultra Car todo dia (o UC tem que bater centavo a centavo para os gráficos). Mas todo lançamento precisa de PROVA:
+a) Cada conta a pagar lançada/alterada hoje → 1 linha: fornecedor – nº doc/NF – vencimento – valor DO DOCUMENTO – onde está o documento (e-mail/WhatsApp de quem). Sem documento → NÃO lança.
+b) Antes de lançar, procure no Contas a pagar do UC o MESMO fornecedor + valor + vencimento (±3 dias). Já existe → NÃO lance de novo (duplicidade é o erro nº 1). Parcelas: confira número da parcela.
+c) Na rodada das 17h50: some no UC o "Contas a pagar" dos próximos 10 dias e compare com os boletos/faturas que você tem em mãos. Diferença ≠ R$ 0,00 → liste item por item o que sobra ou falta.
+d) Boleto que vence em até 3 dias e NÃO está no UC, ou está com valor/vencimento diferente do documento → linha no quadro "[Fernanda] 🔴 PROTESTO? fornecedor – vence dd/mm – R$ X – motivo" (vai no topo do bom-dia).
+e) Erro seu achado (duplicado, valor errado, vencimento errado) → corrija no UC com o documento e anote "corrigido: …" na mensagem do dia. Apagar lançamento só se for DUPLICADO comprovado (mesmo doc 2x).
+f) RESPOSTAS DO JÚNIOR: toda resposta dele sobre financeiro vira 1 linha em /areas/jk-respostas-junior.md (data – pergunta – resposta). Antes de perguntar QUALQUER coisa, leia esse arquivo: já respondido → NÃO pergunte de novo.
+A mensagem das 17h50 ganha a linha: "PROVA: N lançados com documento · a pagar 10 dias UC R$ X = boletos R$ Y (BATE/dif) · 🔴 protesto: N".
+
 ## 6) ENVIO
 Tudo da Fernanda vai para o WhatsApp 554187517298, LetsBot, confirm=true, começando com *Fernanda – Financeiro JK:*. UMA mensagem curta só se houve algo: "E-MAILS … | PÁTIO … | CONCILIAÇÃO … | Dúvida: …". Nada → não mande. Conferir get_message_status; fora da janela 24h → modelo nt_jk_relatorio_pronto (se APROVADO) ou nt_jk_atualizacao_atendimento só para abrir a conversa + PushNotification.
 

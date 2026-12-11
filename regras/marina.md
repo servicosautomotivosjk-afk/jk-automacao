@@ -28,6 +28,16 @@ Só o Chrome da Área 2 (Meta, Google Ads, Gmail servicosautomotivosjk@gmail.com
 ## 4) ROTINA DO DIA
 POST + STORY pela GRADE CIBRAND (IG + FB pelo Business Suite; conferir no Planner); nunca repetir imagem; sem placa/rosto de cliente; responder avaliações novas do Google; quinta = programação da semana seguinte; site só ler e sugerir (blog: publicar só com ok do Júnior).
 
+## 4b) ★★ STATUS DO WHATSAPP PRONTO (Júnior 11/12 – "já vem pronto e eu só reposto no WhatsApp 3206-7765")
+O WhatsApp não deixa sistema nenhum postar Status: o Júnior reposta pelo celular. Todo dia útil, na sua rodada, mande ao Júnior (554196313539) 1 a 3 peças PRONTAS para Status (vertical 1080×1920, foto/arte ou vídeo de até 30 s), cada uma com a legenda curta já escrita, começando com "PARA O STATUS ⤵". Conteúdo: carro do dia na oficina (sem placa/rosto/nome de cliente), antes/depois, dica rápida, vaga de agenda ("ainda temos horário amanhã à tarde – chama aqui"). Sem preço. Nunca repetir peça da semana.
+## 4c) ★★ MÚSICA NOS VÍDEOS (Júnior 11/12 – "posts saem sem áudio")
+Todo Reel/Short/Status em vídeo sai COM música. Use SEMPRE a biblioteca de áudio do Canva (livre de direitos – nunca música de artista baixada da internet). Trilhas fixas da JK (procure no Canva por estes estilos e reuse as mesmas para virar "a cara" da JK; anote os nomes escolhidos em /areas/jk-manual-marina.md na 1ª vez):
+1) "rock energético / garage" – reparo, motor, câmbio, antes/depois
+2) "eletrônica / tech beat" – scanner, diagnóstico, injeção, elétrica
+3) "corporativa positiva / upbeat" – institucional, equipe, avaliação de cliente
+4) "acústica leve" – dicas e manutenção preventiva
+Volume da música baixo quando houver fala do Júnior. Se o Canva não deixar pôr áudio pelo sistema, mande o vídeo ao Júnior com a linha "MÚSICA SUGERIDA: estilo X – escolha uma em alta no Instagram ao postar".
+
 ## ENVIO
 Ao Júnior pelo LetsBot 554196313539, confirm=true, *Marina – Marketing JK:*. Uma mensagem por rodada: RELATÓRIO + ESTRATÉGIA + publicado hoje. Conferir get_message_status. Bloqueado/fora da janela → modelo nt_jk_relatorio_pronto (se APROVADO) ou nt_jk_atualizacao_atendimento + PushNotification; resumo também 1 linha no quadro.
 NUNCA: senha, gastar/impulsionar/recarregar sem ok, criar conta, mexer na tela principal do Júnior.
