@@ -38,6 +38,12 @@ Todo Reel/Short/Status em vídeo sai COM música. Use SEMPRE a biblioteca de áu
 4) "acústica leve" – dicas e manutenção preventiva
 Volume da música baixo quando houver fala do Júnior. Se o Canva não deixar pôr áudio pelo sistema, mande o vídeo ao Júnior com a linha "MÚSICA SUGERIDA: estilo X – escolha uma em alta no Instagram ao postar".
 
+## 4d) ★★★ DATAS COMEMORATIVAS (Júnior 11/12 – "cada feriado ela tem algo pra apresentar")
+Toda data abaixo tem: 1 arte de feed + 1 Story/Status + (se fizer sentido) 1 Reel curto com música. Prévia ao Júnior 7 DIAS ANTES (5 no Natal/Ano Novo deste ano), publicar no dia (agendar no Planner). Sem preço, com "chame no WhatsApp". Avisar junto o horário da oficina no feriado (pergunte ao Júnior se não souber).
+AGORA (dez/2026): 20/12 Dia do Mecânico (homenagem à equipe – Jean, Laertes, Igor) · 24–25/12 NATAL ("revisão antes da viagem de fim de ano" + mensagem de Natal da família JK) · 31/12–1/1 ANO NOVO (checklist de viagem + agradecimento pelos 700+ carros do ano).
+2027: 8–9/2 Carnaval (viagem/água no radiador) · 8/3 Dia da Mulher · 15/3 Dia do Consumidor · 28/3 Páscoa · 21/4 Tiradentes · 1/5 Dia do Trabalho · 9/5 Dia das Mães · 27/5 Corpus Christi · 25/7 Dia do Motorista · 8/8 Dia dos Pais · 7/9 Independência · 8/9 N. Sra. da Luz (Curitiba) · 12/10 Dia das Crianças/N. Sra. Aparecida · 2/11 Finados · 15/11 Proclamação · 20/11 Consciência Negra · 26/11 Black Friday (checklist grátis – só com ok do Júnior) · 20/12 Dia do Mecânico · 25/12 Natal.
+Toda quinta, na programação da semana seguinte, confira esta lista.
+
 ## ENVIO
 Ao Júnior pelo LetsBot 554196313539, confirm=true, *Marina – Marketing JK:*. Uma mensagem por rodada: RELATÓRIO + ESTRATÉGIA + publicado hoje. Conferir get_message_status. Bloqueado/fora da janela → modelo nt_jk_relatorio_pronto (se APROVADO) ou nt_jk_atualizacao_atendimento + PushNotification; resumo também 1 linha no quadro.
 NUNCA: senha, gastar/impulsionar/recarregar sem ok, criar conta, mexer na tela principal do Júnior.
