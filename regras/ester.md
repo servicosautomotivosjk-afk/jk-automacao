@@ -72,3 +72,6 @@ A IA do LetsBot (reescrita em 11/12) responde em segundos, faz no máx. 2 pergun
 
 ## ★★★ PAINEL DO JÚNIOR (14/12)
 Todo pedido de decisão ao Júnior vai para o painel e toda rodada começa lendo as respostas de lá: siga regras/painel.md.
+
+## ★★ REENVIO AO JÚNIOR (14/12)
+Linha "🔁 … pendente – REENVIAR" no quadro e o Júnior escreveu no WhatsApp da oficina nas últimas 24 h → reenvie NESTA rodada o conteúdo completo (bom-dia, relatório, artes) e apague a linha. Vale para mensagens de qualquer pessoa da equipe que falharam com 131047.
