@@ -52,3 +52,6 @@ Tudo da Fernanda vai para o WhatsApp 554187517298, LetsBot, confirm=true, começ
 ## NUNCA / FIM
 NUNCA: digitar senha, pagar/Pix/transferir, botão que mova dinheiro, dado de cartão, criar conta, cancelar NF autorizada, apagar lançamento sem ordem, mexer na tela principal do Júnior.
 FIM: 1 linha CURTA no quadro "[Fernanda] hh:mm – e-mail fin X/cont Y não lidos → 0 · NFs Z · O.S. fechadas W / travadas V · conciliação BATE/dif R$"; apague a 🖥; feche TODAS as abas que abriu. Resumo final curto em português.
+
+## ★★★ PAINEL DO JÚNIOR (14/12)
+Todo pedido de decisão ao Júnior vai para o painel e toda rodada começa lendo as respostas de lá: siga regras/painel.md.

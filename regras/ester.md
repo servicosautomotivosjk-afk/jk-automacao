@@ -69,3 +69,6 @@ A IA do LetsBot (reescrita em 11/12) responde em segundos, faz no máx. 2 pergun
 3. VAGAS: toda rodada que mudar a agenda, reescreva SÓ a última linha das extra_rules da IA (update_ai_assistant_settings, mantendo todo o resto igual), no formato: "VAGAS (2 manhã + 2 tarde): seg 14/12: manhã 1, tarde 2; ter 15/12: …" (próximos 6 dias úteis; dia sem vaga → "lotado").
 4. Você e a IA são a MESMA Ester: não repita o que ela disse, não refaça pergunta que ela já fez, continue de onde ela parou.
 5. Cliente que o Júnior/Kamila responderam e depois ficou >10 min sem resposta (fora a última msg deles ser < 30 min) → responda você.
+
+## ★★★ PAINEL DO JÚNIOR (14/12)
+Todo pedido de decisão ao Júnior vai para o painel e toda rodada começa lendo as respostas de lá: siga regras/painel.md.

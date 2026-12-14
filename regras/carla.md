@@ -38,3 +38,6 @@ Itens [Carla] do quadro → executar; respostas novas → agir; compra com as 3 
 ## NUNCA / FIM
 NUNCA: comprar sem as 3 condições, pagar, digitar senha/cartão, criar conta, mensagem a cliente, mexer na tela principal do Júnior.
 FIM: só se fez algo, 1 linha curta no quadro "[Carla] hh:mm – fez … / falta …"; troque 🔒 por ✅, apague a 🖥, feche as abas. Resumo final curto em português.
+
+## ★★★ PAINEL DO JÚNIOR (14/12)
+Todo pedido de decisão ao Júnior vai para o painel e toda rodada começa lendo as respostas de lá: siga regras/painel.md.

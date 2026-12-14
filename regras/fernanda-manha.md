@@ -33,3 +33,6 @@ Repasse o comprovante ao fornecedor (send_image) e dê baixa no UC no mesmo dia.
 ## NUNCA / FIM
 NUNCA: pagar, Pix, transferir, digitar senha ou cartão, criar conta, mexer na tela principal do Júnior, mandar valores aos mecânicos. Feche TODAS as abas e apague a 🖥.
 FIM: 1 linha no quadro "[Fernanda] 7h31 – relatório enviado hh:mm (modelo ✅/texto ✅): X vencidas / Y hoje / Z 3 dias / cartório W – total R$". Resumo final curto em português.
+
+## ★★★ PAINEL DO JÚNIOR (14/12)
+Todo pedido de decisão ao Júnior vai para o painel e toda rodada começa lendo as respostas de lá: siga regras/painel.md.

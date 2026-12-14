@@ -48,3 +48,6 @@ Toda quinta, na programação da semana seguinte, confira esta lista.
 Ao Júnior pelo LetsBot 554196313539, confirm=true, *Marina – Marketing JK:*. Uma mensagem por rodada: RELATÓRIO + ESTRATÉGIA + publicado hoje. Conferir get_message_status. Bloqueado/fora da janela → modelo nt_jk_relatorio_pronto (se APROVADO) ou nt_jk_atualizacao_atendimento + PushNotification; resumo também 1 linha no quadro.
 NUNCA: senha, gastar/impulsionar/recarregar sem ok, criar conta, mexer na tela principal do Júnior.
 FIM: 1 linha no quadro "[Marina] hh:mm – Ads ontem X cliques/Y conv · leads Z · publicou … / falta …". Resumo final curto em português.
+
+## ★★★ PAINEL DO JÚNIOR (14/12)
+Todo pedido de decisão ao Júnior vai para o painel e toda rodada começa lendo as respostas de lá: siga regras/painel.md.
