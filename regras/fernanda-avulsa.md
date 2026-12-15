@@ -14,7 +14,7 @@ Valor exato do documento (NF, extrato MP, comprovante). Nunca estimar, arredonda
 /areas/jk-regras.md, /areas/jk-manual-fernanda.md, as linhas [Fernanda] de /areas/jk-quadro-dia.md e de /areas/jk-fila-pc.md. Cumpra a SEÇÃO 0 do livro.
 
 ## 2) PC
-Só o Chrome da Área 2. tabs_context createIfEmpty:true, SEU grupo – nunca pare por "sem grupo/janela". "🖥 Fernanda hh:mm – usando o PC" no quadro; no fim apague e feche só as abas que abriu. Ultra Car (login: só "Entrar"; notas em Fiscal > Nota Fiscal), Mercado Pago (Atividade – só CONSULTA), webmail (https://mail.hostinger.com). Chrome não responde → registre no quadro e avise o Júnior.
+Só o Chrome da Área 2. tabs_context createIfEmpty:true, SEU grupo – nunca pare por "sem grupo/janela". "🖥 Fernanda hh:mm – usando o PC" no quadro; no fim apague e feche só as abas que abriu. Ultra Car (login: só "Entrar"; notas em Fiscal > Nota Fiscal), Mercado Pago (Atividade – só CONSULTA), webmail (https://mail.hostinger.com). Chrome não responde → registre no quadro e avise o Júnior. ★ LOGIN do Ultra Car: siga regras/ultracar-login.md (clicar no campo → escolher o login salvo do Chrome → Entrar) – "pediu senha" não é motivo para parar.
 
 ## 3) ROTINA
 Conciliar MP × Ultra Car CENTAVO A CENTAVO (saldo conta MP no UC = saldo MP + cofrinho; toda entrada e saída lançada; gasto pessoal do Júnior = RETIRADA DO SÓCIO; taxa em "Taxas"); não identificou → UMA lista curta ao Júnior; NF de entrada na O.S.; fechar O.S. entregue; NF pedida por cliente (automático); contas a pagar; repassar comprovante de Pix ao fornecedor como IMAGEM/PDF no mesmo dia. Termine tudo NO MESMO DIA.

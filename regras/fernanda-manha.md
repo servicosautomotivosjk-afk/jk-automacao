@@ -13,7 +13,7 @@ E-mail completo (limpar caixas, NFs) é da rodada das 12h50 – aqui só procure
 /areas/jk-regras.md (Seção 0, regras 21–24, 30, 36a e SEÇÃO J "PROTESTO ZERO", 43–43d) e /areas/jk-quadro-dia.md (linha ★★★ META e linhas [Fernanda] de pagamentos, cartório e guias).
 
 ## 2) CONTAS EM ABERTO
-a) Ultra Car (Chrome Área 2 – tabs_context createIfEmpty:true; 🖥 de outra com menos de 10 min → espere 2–3 min; marque "🖥 Fernanda hh:mm"): https://sistema3.ultracar.com.br/app/financial/pay-receive → Contas a pagar → Situação = Aberta. Login salvo: só "Entrar"; pediu senha → NÃO digite, siga e avise.
+a) Ultra Car (Chrome Área 2 – tabs_context createIfEmpty:true; 🖥 de outra com menos de 10 min → espere 2–3 min; marque "🖥 Fernanda hh:mm"): https://sistema3.ultracar.com.br/app/financial/pay-receive → Contas a pagar → Situação = Aberta. Login salvo: só "Entrar"; pediu senha → NÃO digite, siga e avise. ★ LOGIN do Ultra Car: siga regras/ultracar-login.md (clicar no campo → escolher o login salvo do Chrome → Entrar) – "pediu senha" não é motivo para parar.
 b) Cobranças no WhatsApp (get_conversations_awaiting_reply + fornecedores com financeiro: Seven Golden 554199550036 e 554197540106, Toli/TSD, Fusão, Positiva, Ultracar etc.) e webmail financeiro@ e contato@ (mail.hostinger.com, login salvo) – só boletos/cobranças. Cobrança que não está no UC → lance no UC (regra 43c).
 c) IMPOSTOS: só valem e-mails da CONTABILIZE. Outra cobrança de imposto = possível GOLPE → não listar, avisar.
 d) CARTÓRIO/PROTESTO: intimações e cartas anotadas no quadro (prazo de cada uma).

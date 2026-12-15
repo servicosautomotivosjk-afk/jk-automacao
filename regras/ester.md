@@ -55,7 +55,7 @@ Conversas aguardando resposta → responder SÓ cliente sem dono, começando com
 (c) Serviço rápido (óleo e filtro, palheta, lâmpada, bateria) → só pela seção PREÇOS da tabela, com a regra de VALORES acima; não está lá → (b).
 
 ## 6) PC
-Só se precisar. 🖥 de outra com menos de 10 min no quadro → deixe para a próxima rodada (avulsa: espere 2–3 min). Senão: tabs_context com createIfEmpty:true, SEU grupo, 🖥 no quadro; NO FIM apague a 🖥 e FECHE TODAS AS ABAS QUE ABRIU. Orçamento ao cliente = SÓ o PDF gerado pelo Ultra Car.
+Só se precisar. 🖥 de outra com menos de 10 min no quadro → deixe para a próxima rodada (avulsa: espere 2–3 min). Ultra Car pedindo login → regras/ultracar-login.md. Senão: tabs_context com createIfEmpty:true, SEU grupo, 🖥 no quadro; NO FIM apague a 🖥 e FECHE TODAS AS ABAS QUE ABRIU. Orçamento ao cliente = SÓ o PDF gerado pelo Ultra Car.
 
 ## ENVIO / NUNCA / FIM
 ENVIO: LetsBot com confirm=true quando seguir o livro; dúvida → não envia e avisa o Júnior (554196313539). Conferir get_message_status.

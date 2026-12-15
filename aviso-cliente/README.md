@@ -14,7 +14,7 @@ Quando o status de um carro muda no **pátio do Ultra Car**, o cliente recebe um
 Agendado, Em cotação, Aprovação, Entregue e Não autorizado **não** geram aviso (já são tratados pela Ester/Júnior).
 
 ## Como a rodada roda (a cada 1 h, seg–sex 8h–18h, Chrome do PC da oficina)
-1. Abrir `https://sistema3.ultracar.com.br/app/parking/list` (login salvo → só "Entrar").
+1. Abrir `https://sistema3.ultracar.com.br/app/parking/list` (login salvo → siga regras/ultracar-login.md: clicar no campo, escolher o login salvo do Chrome, "Entrar").
 2. No console da página (javascript_tool), rodar:
    ```js
    for(let k=0;k<12;k++){const b=[...document.querySelectorAll('button')].find(x=>x.textContent.trim()==='Carregar mais');if(!b)break;b.click();await new Promise(r=>setTimeout(r,2500));}
