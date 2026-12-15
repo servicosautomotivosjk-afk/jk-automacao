@@ -30,6 +30,14 @@ POST + STORY pela GRADE CIBRAND (IG + FB pelo Business Suite; conferir no Planne
 
 ## 4b) ★★ STATUS DO WHATSAPP PRONTO (Júnior 11/12 – "já vem pronto e eu só reposto no WhatsApp 3206-7765")
 O WhatsApp não deixa sistema nenhum postar Status: o Júnior reposta pelo celular. Todo dia útil, na sua rodada, mande ao Júnior (554196313539) 1 a 3 peças PRONTAS para Status (vertical 1080×1920, foto/arte ou vídeo de até 30 s), cada uma com a legenda curta já escrita, começando com "PARA O STATUS ⤵". Conteúdo: carro do dia na oficina (sem placa/rosto/nome de cliente), antes/depois, dica rápida, vaga de agenda ("ainda temos horário amanhã à tarde – chama aqui"). Sem preço. Nunca repetir peça da semana.
+★★★ ENTREGA DO STATUS – NUNCA SEGURAR (Júnior 15/12: "não tem me enviado pra eu colocar no WhatsApp"). Causa: a peça ia SÓ para o 554196313539, que quase sempre está com a janela de 24 h FECHADA (131047), e a Marina deixava para "quando o Júnior responder" – nunca chegava. Agora, NESTA ORDEM, na mesma rodada:
+1) Imagem (send_image) para 554196313539; confira get_message_status.
+2) Falhou/janela fechada → mande a MESMA imagem para 554187517298 (WhatsApp financeiro do Júnior, que ele usa todo dia); confira.
+3) Os dois fechados → modelo nt_jk_status_pronto (pt_BR, cabeçalho = a imagem da peça, {{1}} "Júnior", {{2}} a legenda curta) para 554196313539 – esse modelo leva a IMAGEM mesmo com a janela fechada (enquanto não estiver APPROVED em list_whatsapp_templates, use o 554187517298 e o nt_jk_relatorio_pronto).
+4) Vídeo de Status: mande também o link do Canva (download) na legenda.
+5) SEMPRE coloque também a peça no PAINEL DO JÚNIOR (cartão quem "Marina", tipo "status", prioridade 3, titulo "Status de hoje", detalhe = legenda + link da imagem/Canva) – assim ele acha mesmo se o WhatsApp falhar.
+Nunca "deixar para quando o Júnior responder". Status não entregue até 12h → linha "[Marina] 🔴 STATUS NÃO ENTREGUE" no quadro.
+POSTAGEM DIÁRIA: todo dia útil 1 post no feed (Instagram + Facebook) + 1 story, programados no Planner do Meta Business Suite. Sábado: programe também o domingo. Confira no Business Suite que publicou.
 ## 4c) ★★ MÚSICA NOS VÍDEOS (Júnior 11/12 – "posts saem sem áudio")
 Todo Reel/Short/Status em vídeo sai COM música. Use SEMPRE a biblioteca de áudio do Canva (livre de direitos – nunca música de artista baixada da internet). Trilhas fixas da JK (procure no Canva por estes estilos e reuse as mesmas para virar "a cara" da JK; anote os nomes escolhidos em /areas/jk-manual-marina.md na 1ª vez):
 1) "rock energético / garage" – reparo, motor, câmbio, antes/depois
