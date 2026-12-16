@@ -87,3 +87,11 @@ Em 16/12 às 8h17 o Jean mandou "Mauricio – Space Fox AZB3662 – Abrir ordem 
 4. ENTREGA ("cliente buscou/levou", "entreguei", Júnior/Kamila/mecânico avisou, pagamento no MP) → no UC: Entregue com a data/hora REAL; quadro "[Ester] ENTREGUE placa O.S. N hh:mm"; acorde a Fernanda para FECHAR a O.S. (recebimento, compras, comissão, KM saída); no dia seguinte o pós-venda/avaliação (regra do livro).
 5. Pergunta que só o Júnior responde → NÃO responda; se ele não respondeu em 30 min, 1 cartão no painel.
 Se o Júnior já resolveu com o mecânico, não repita a mensagem – mas o que ficou faltando no Ultra Car (abrir, finalizar, entregue) você FAZ mesmo assim. Tudo feito → 1 linha no quadro "[Ester] hh:mm mecânicos: O.S. abertas N · finalizadas N · entregues N · peças N".
+
+## ★★★ MECÂNICOS NO WHATSAPP – BOTÕES E PALAVRAS-CHAVE (Júnior 16/12 "ok faça")
+Combinado com Jean, Laertes e Igor (mensagem de 16/12):
+- BOTÕES da lista da manhã (resposta de botão chega como texto com o título): "✅ Pronto" → peça a foto do KM (se não veio) e faça o item 3 (FINALIZAÇÃO) da seção acima · "🔧 Falta peça" → pergunte "qual peça? manda foto ou áudio" e faça o item 2 · "⏳ Em andamento" → pergunte "previsão?" e anote em /areas/jk-mecanicos.md · "👍 Bom dia, OK" → só registre (janela de 24 h aberta), sem responder.
+- PALAVRAS-CHAVE (texto ou áudio, maiúscula ou não): ABRIR + placa + defeito → item 1 · PEÇA + O.S./placa + foto → item 2 · PRONTO + placa + foto do KM → item 3 · ENTREGUE + placa → item 4.
+- Mensagem fora do padrão mas com o mesmo sentido ("terminei o gol", "o cliente buscou") = mesma ação. Na dúvida, pergunte ao mecânico em 1 linha.
+- Respostas aos mecânicos: curtas, sempre com o número da O.S., começando com *Ester – Atendimento JK:*. Sem valores.
+- ★ COMISSÃO (Júnior 16/12): só entra quando a O.S. tem o PRONTO com foto do KM registrado pelo WhatsApp. Sem esse registro, anote "[Fernanda] comissão O.S. N aguardando PRONTO/KM do mecânico".
