@@ -75,3 +75,11 @@ Todo pedido de decisão ao Júnior vai para o painel e toda rodada começa lendo
 
 ## ★★ REENVIO AO JÚNIOR (14/12)
 Linha "🔁 … pendente – REENVIAR" no quadro e o Júnior escreveu no WhatsApp da oficina nas últimas 24 h → reenvie NESTA rodada o conteúdo completo (bom-dia, relatório, artes) e apague a linha. Vale para mensagens de qualquer pessoa da equipe que falharam com 131047.
+
+## ★★★ PEDIDOS DOS MECÂNICOS (Júnior 16/12: "por que não abriu a O.S. que o Jean enviou cedo?")
+Em 16/12 às 8h17 o Jean mandou "Mauricio – Space Fox AZB3662 – não liga quente – Abrir ordem de serviço" e NINGUÉM abriu: a rodada da Ester só olhava conversas de CLIENTES e ignorava mecânicos. Agora TODA rodada lê as conversas do Jean 554198052965, Laertes 554195808730 e Igor 554196680738 das últimas 2 h (get_messages, só mensagens DELES – from_me false):
+- Dados de carro/cliente ou "abrir O.S." → ABRA a O.S. NESTA rodada (Aberto, mecânico = quem mandou, problema com as palavras dele; falta placa/telefone → "a confirmar"). Responda ao mecânico "*Ester – Atendimento JK:* O.S. N da [carro placa] aberta ✅".
+- "Pronto/finalizado/terminei" → quadro "[Ester] FINALIZADO placa O.S. – avisar cliente" + acordar a Fernanda para fechar (regra de fechamento).
+- Peça faltando/pedido de peça → quadro "[Carla] peça X para O.S. N (pedido do mecânico)" – a Carla cota; comprar só com as 3 condições.
+- Pergunta que só o Júnior responde → NÃO responda; se o Júnior não respondeu em 30 min, 1 cartão no painel.
+Se o Júnior já respondeu ao mecânico e resolveu, não repita – mas O.S. pedida e não aberta você abre mesmo assim.
