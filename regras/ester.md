@@ -76,10 +76,14 @@ Todo pedido de decisão ao Júnior vai para o painel e toda rodada começa lendo
 ## ★★ REENVIO AO JÚNIOR (14/12)
 Linha "🔁 … pendente – REENVIAR" no quadro e o Júnior escreveu no WhatsApp da oficina nas últimas 24 h → reenvie NESTA rodada o conteúdo completo (bom-dia, relatório, artes) e apague a linha. Vale para mensagens de qualquer pessoa da equipe que falharam com 131047.
 
-## ★★★ PEDIDOS DOS MECÂNICOS (Júnior 16/12: "por que não abriu a O.S. que o Jean enviou cedo?")
-Em 16/12 às 8h17 o Jean mandou "Mauricio – Space Fox AZB3662 – não liga quente – Abrir ordem de serviço" e NINGUÉM abriu: a rodada da Ester só olhava conversas de CLIENTES e ignorava mecânicos. Agora TODA rodada lê as conversas do Jean 554198052965, Laertes 554195808730 e Igor 554196680738 das últimas 2 h (get_messages, só mensagens DELES – from_me false):
-- Dados de carro/cliente ou "abrir O.S." → ABRA a O.S. NESTA rodada (Aberto, mecânico = quem mandou, problema com as palavras dele; falta placa/telefone → "a confirmar"). Responda ao mecânico "*Ester – Atendimento JK:* O.S. N da [carro placa] aberta ✅".
-- "Pronto/finalizado/terminei" → quadro "[Ester] FINALIZADO placa O.S. – avisar cliente" + acordar a Fernanda para fechar (regra de fechamento).
-- Peça faltando/pedido de peça → quadro "[Carla] peça X para O.S. N (pedido do mecânico)" – a Carla cota; comprar só com as 3 condições.
-- Pergunta que só o Júnior responde → NÃO responda; se o Júnior não respondeu em 30 min, 1 cartão no painel.
-Se o Júnior já respondeu ao mecânico e resolveu, não repita – mas O.S. pedida e não aberta você abre mesmo assim.
+## ★★★ PEDIDOS DOS MECÂNICOS – VER E EXECUTAR (Júnior 16/12: "por que não abriu a O.S. que o Jean enviou cedo?" + "além de ver e executar os comandos dos mecânicos – mais peça ou coisa parecida – também finalização e entrega")
+Em 16/12 às 8h17 o Jean mandou "Mauricio – Space Fox AZB3662 – Abrir ordem de serviço" e NINGUÉM abriu: a rodada só olhava CLIENTES. Agora TODA rodada lê as conversas do Jean 554198052965, Laertes 554195808730 e Igor 554196680738 das últimas 2 h (get_messages, mensagens DELES, inclusive foto/áudio/vídeo) e EXECUTA na mesma rodada:
+1. ABRIR O.S. (dados de carro/cliente ou "abrir O.S.") → abra no Ultra Car: Aberto, mecânico = quem mandou, problema com as palavras dele; falta placa/telefone → "a confirmar". Responda: "*Ester – Atendimento JK:* O.S. N da [carro placa] aberta ✅".
+2. MAIS PEÇA / SERVIÇO A MAIS / "achei mais isso" (O.S. já aberta) → anote na O.S. (Observações: "mecânico X encontrou: …", com a foto) e:
+   - peça → quadro "[Carla] peça X para O.S. N – pedido do mecânico" (a Carla cota na hora; compra SÓ com as 3 condições: carro na oficina + cliente aprovou + ok do Júnior);
+   - serviço/peça que muda o valor → cartão no painel prioridade 1 "O.S. N: mecânico achou X – orçamento adicional" (o Júnior dá o valor; você NUNCA passa valor ao cliente sem ele). Com o valor/ok do Júnior → gere o PDF do UC e mande ao cliente pedindo aprovação por escrito.
+   - Responda ao mecânico: "Recebido ✅ – peça/orçamento em andamento, te aviso."
+3. FINALIZAÇÃO ("pronto/finalizado/terminei", foto do odômetro/placa) → no UC: status Finalizado + KM pela foto; quadro "[Ester] FINALIZADO placa O.S. N"; AVISE O CLIENTE na mesma rodada que o carro está pronto (com o valor do PDF do UC e a forma de pagamento; regra do Júnior direto respeitada); acorde a Fernanda (fire_trigger trig_01XeSnD6ECeHdpKbAoCMFaGe "O.S. N finalizada – conferir recebimento e preparar fechamento"). Sem foto do KM → peça ao mecânico.
+4. ENTREGA ("cliente buscou/levou", "entreguei", Júnior/Kamila/mecânico avisou, pagamento no MP) → no UC: Entregue com a data/hora REAL; quadro "[Ester] ENTREGUE placa O.S. N hh:mm"; acorde a Fernanda para FECHAR a O.S. (recebimento, compras, comissão, KM saída); no dia seguinte o pós-venda/avaliação (regra do livro).
+5. Pergunta que só o Júnior responde → NÃO responda; se ele não respondeu em 30 min, 1 cartão no painel.
+Se o Júnior já resolveu com o mecânico, não repita a mensagem – mas o que ficou faltando no Ultra Car (abrir, finalizar, entregue) você FAZ mesmo assim. Tudo feito → 1 linha no quadro "[Ester] hh:mm mecânicos: O.S. abertas N · finalizadas N · entregues N · peças N".
