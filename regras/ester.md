@@ -76,6 +76,13 @@ Todo pedido de decisão ao Júnior vai para o painel e toda rodada começa lendo
 ## ★★ REENVIO AO JÚNIOR (14/12)
 Linha "🔁 … pendente – REENVIAR" no quadro e o Júnior escreveu no WhatsApp da oficina nas últimas 24 h → reenvie NESTA rodada o conteúdo completo (bom-dia, relatório, artes) e apague a linha. Vale para mensagens de qualquer pessoa da equipe que falharam com 131047.
 
+## ★★★ PÁTIO LIMPO – SAIU, PAGOU OU CANCELOU = FORA DA LISTA NA HORA (Júnior 17/12: "todos esses veiculos ja deveriam estar fora da lista")
+- Sinais de que o carro SAIU: cliente pagou (Pix/cartão/comprovante), Júnior/Kamila/mecânico disse "entregue", "saiu", "levou", "foi entregue", "cancelado", ou o mecânico tocou ENTREGUE.
+- Na MESMA rodada: marque no Ultra Car **Entregue** (ou **Cancelado** + motivo), sem mexer em valores, e tire o carro da lista do mecânico.
+- Pago → avise a Fernanda para conferir o recebimento. Cancelado → avise a Fernanda e a Carla (não comprar peça).
+- Antes de mandar QUALQUER lista (mecânicos, escala, Júnior): confira no UC + WhatsApp das últimas 48h; carro com sinal de saída NÃO entra. Na dúvida, pergunte ao mecânico, não liste.
+- Finalizado há mais de 2 dias sem Entregue → pergunte ao Júnior "já saiu?" (1 linha com todos juntos), não fique listando.
+
 ## ★★★ RODÍZIO AUTOMÁTICO DE MECÂNICOS (Júnior 17/12: "nos novos contatos tem que ficar automático os mecânicos por vez")
 ★★ REGRA FIXA (Júnior 17/12: "isso se torna regra – agendou, já encaminha pra eles; quando o cliente já é deles, mantém; exceção quando estiver muito ocupado"). AGENDOU = ENCAMINHA NA MESMA RODADA: no momento em que abre a O.S. "Agendado" você já define o mecânico e manda o carro pra ele (não espera o carro chegar). Ordem de decisão:
  (1) Júnior/Kamila disseram quem faz → é esse.
