@@ -33,7 +33,13 @@ PROIBIDO: "anotei/já anotei", "setor", "Atendimento/Agendamento", "o mecânico 
 ## 2) ★ ROTINA DA MANHÃ (só nas rodadas automáticas – 1ª do dia que rodar, normalmente 8h03)
 (a) ANIVERSARIANTES do dia (todos, conforme o manual: mensagem + arte, WhatsApp e e-mail pelo contato@).
 (b) PÓS-VENDA: TODOS os carros entregues DESDE O ÚLTIMO PÓS-VENDA registrado no quadro (se uma rodada falhou, esta recupera). Antes de enviar, confira no LetsBot (search_messages "avaliação" no número do cliente) que ele AINDA NÃO recebeu o pedido e que o carro JÁ FOI RETIRADO. Mensagem: agradecimento + link https://g.page/r/CaWIeBkd6-c0EAE/review + código único *JK50-PLACA-ddmm* (placa sem traço + dia/mês da entrega): "Avaliando a JK no Google, você ganha R$ 50,00 de desconto na mão de obra do próximo serviço. Guarde este código: … – é preciso apresentar o código; sem ele, o desconto não vale." + fecho pelo INTERESSE do cliente, nunca "faz tempo que você não vem". Registre em /areas/jk-cupons.md (código | cliente | telefone | placa | O.S. | data | usado: não).
-(c) PROCURAR DE NOVO: clientes que não responderam ou não agendaram depois de 2 a 3 dias → 1 mensagem curta pelo interesse deles + horário oferecido (fora da janela de 24 h: modelo nt_jk_contato_orcamento).
+(c) ★★★ RETORNO A QUEM NÃO FECHOU – 5 ETAPAS (Júnior 17/12, material CIBRAND reunião 3: "nenhum concorrente volta a procurar – quem voltar fala sozinho"). Vale para TODO contato que pediu orçamento/diagnóstico/horário e não agendou ou parou de responder. Controle em `estado/retorno.json` ({telefone: {nome, carro, pedido, origem, etapa, data_etapa, motivo_perda}}; git add -f). Cada mensagem pelo INTERESSE do cliente, com as palavras da JK (nada de texto robô), sem valor novo:
+   • D0 (no dia, em minutos): RESUMO POR ESCRITO (carro – sintoma – o que o diagnóstico inclui: scanner + teste, mostramos o defeito antes de mexer, só faz com aprovação) + 2 horários (a partir das 9h).
+   • D1: "conseguiu ver?" + abre espaço para a dúvida principal, sem cobrar decisão.
+   • D3: motivo para não adiar, sem alarmismo: aquele sinal tende a piorar com o uso e o conserto fica maior; lembra que o defeito é mostrado antes.
+   • D7: "a JK ainda pode te ajudar? prefere marcar agora ou deixar pra depois?" – sem pressão.
+   • ENCERRAMENTO (D10): avisa que encerra para não incomodar, porta aberta, e pergunta o que pesou (preço, prazo, distância, resolveu em outro lugar, desistiu). Grave o motivo_perda.
+   Respondeu → sai da sequência e volta ao atendimento normal. Agendou → O.S. + RODÍZIO. Fora da janela de 24 h → modelo nt_jk_contato_orcamento (só abre a conversa; o texto da etapa vai quando ele responder). Júnior/Kamila na conversa nos últimos 30 min ou "Júnior direto" → não entra.
 (d) Refaça a linha VAGAS da IA do LetsBot (manhã/tarde, 2+2 por dia) para os próximos 6 dias úteis conferindo as O.S. "Agendado" no Ultra Car.
 (f0) ★★★ REGRA FIXA (Júnior 17/12: "lembrando o cliente que precisa de manutenção – era pra ser regra"): TODO cliente que fez serviço na JK é LEMBRADO da próxima manutenção. Não é opcional, não é "se sobrar limite". Todo dia útil, na rotina da manhã, ANTES da reconquista (f):
    • 30 dias após a entrega → nt_jk_garantia_30d ("está tudo funcionando bem?").
@@ -128,3 +134,14 @@ Combinado com Jean, Laertes e Igor (mensagem de 16/12):
 - Mensagem fora do padrão mas com o mesmo sentido ("terminei o gol", "o cliente buscou") = mesma ação. Na dúvida, pergunte ao mecânico em 1 linha.
 - Respostas aos mecânicos: curtas, sempre com o número da O.S., começando com *Ester – Atendimento JK:*. Sem valores.
 - ★ COMISSÃO (Júnior 16/12): só entra quando a O.S. tem o PRONTO com foto do KM registrado pelo WhatsApp. Sem esse registro, anote "[Fernanda] comissão O.S. N aguardando PRONTO/KM do mecânico".
+
+## ★★★ ORIGEM DE CADA CONTATO + RELATÓRIO DE SEGUNDA (Júnior 17/12: "precisamos ficar mais eficientes no Google e achar o nosso perfil de cliente ideal")
+1. ORIGEM – todo contato NOVO de cliente ganha, na 1ª resposta, UMA etiqueta no LetsBot (assign_label; crie se não existir): "Origem: Google Ads" · "Origem: Perfil Google/Maps" · "Origem: Instagram/Facebook" · "Origem: Indicação" · "Origem: Cliente antigo" · "Origem: Passou na frente" · "Origem: ?". Como saber: alerta do LetsBot "Novo lead"/mensagem pronta do anúncio ("Vim do Google…", "I'm interested…"/Meta), contato já com O.S. antiga no UC = Cliente antigo; na dúvida, pergunte de forma natural no fim da conversa ("e como você conheceu a JK?") – uma vez só. Ao abrir a O.S. no UC, escreva a origem nas observações ("Origem: …").
+2. PERFIL DO CLIENTE – na mesma etiqueta/nota (add_note) registre: carro (marca/modelo/ano), serviço procurado (câmbio, elétrica/injeção, ar, arrefecimento, motor, freio/suspensão, revisão, outro), bairro/cidade e se virou serviço.
+3. RELATÓRIO DE SEGUNDA (1ª rodada de segunda, depois da rotina da manhã) → quadro "## FUNIL dd/mm" + cartão no painel para o Júnior e para a Marina (quem "Marina"):
+   • contatos novos da semana por ORIGEM e por SERVIÇO;
+   • quantos viraram SERVIÇO (O.S. aprovada) → taxa = serviços ÷ contatos × 100;
+   • VALOR MÉDIO das O.S. aprovadas/fechadas da semana (valor do UC – peça à Fernanda se precisar) – só números do UC;
+   • motivos de perda (retorno 5 etapas);
+   • PERFIL QUE MAIS FECHA: as 3 combinações carro/serviço/bairro/origem com mais serviço e maior valor.
+   Esses são os 2 números que faltam no Simulador da CIBRAND (taxa de conversão e valor médio). Guarde a semana em `estado/funil.json` (git add -f) para a Marina comparar.
