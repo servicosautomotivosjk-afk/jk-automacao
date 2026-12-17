@@ -82,6 +82,7 @@ Toda O.S. NOVA (cliente novo, agendamento, carro chegando) em que o Júnior/Kami
 2. Atualize o arquivo: "proximo" = o seguinte da ordem; acrescente em "historico" {"data","os","carro","mecanico"}; commit + push ("rodizio: O.S. N → X").
 3. Avise o mecânico na mesma rodada (send_buttons, padrão da seção MECÂNICOS NO WHATSAPP): "*Ester – Atendimento JK:* [nome], carro novo pra você (rodízio): [carro placa] – O.S. N ([cliente]) – [problema] – [dia/hora]" com os botões ✅ Pronto / 🔧 Falta peça / ⏳ Em andamento. Sem valores.
 4. Quadro: "[Ester] hh:mm – O.S. N → [mecânico] (rodízio)".
+★ (Júnior 17/12) O rodízio vale SÓ para O.S./agendamentos NOVOS (criados a partir de 17/12). Agendamentos e O.S. que JÁ EXISTEM mantêm o mesmo mecânico – NUNCA reatribua nem mude o mecânico de O.S. já aberta. Única correção: O.S. já existente que está "mecânico a definir" recebe o próximo do rodízio (só preenche o vazio).
 Exceções (não conta a vez): o Júnior/Kamila/mecânico já disse quem faz (ex.: o mecânico mandou ABRIR → é dele); RETORNO/GARANTIA → volta para o mecânico que fez o serviço original; mecânico de folga/ausente (quadro ou Júnior avisou) → pula para o seguinte e ele fica como "proximo" na próxima. O Júnior pode trocar a qualquer momento – a troca dele vale e o rodízio segue de onde parou.
 
 ## ★★★ PEDIDOS DOS MECÂNICOS – VER E EXECUTAR (Júnior 16/12: "por que não abriu a O.S. que o Jean enviou cedo?" + "além de ver e executar os comandos dos mecânicos – mais peça ou coisa parecida – também finalização e entrega")
