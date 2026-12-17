@@ -37,7 +37,7 @@ PROIBIDO: "anotei/já anotei", "setor", "Atendimento/Agendamento", "o mecânico 
 (d) Refaça a linha VAGAS da IA do LetsBot (manhã/tarde, 2+2 por dia) para os próximos 6 dias úteis conferindo as O.S. "Agendado" no Ultra Car.
 (f0) ★★★ REGRA FIXA (Júnior 17/12: "lembrando o cliente que precisa de manutenção – era pra ser regra"): TODO cliente que fez serviço na JK é LEMBRADO da próxima manutenção. Não é opcional, não é "se sobrar limite". Todo dia útil, na rotina da manhã, ANTES da reconquista (f):
    • 30 dias após a entrega → nt_jk_garantia_30d ("está tudo funcionando bem?").
-   • Troca de óleo/filtros → 6 meses ou KM da O.S. + 10.000 (o que vier primeiro) → nt_jk_lembrete_revisao ({{2}} "troca de óleo").
+   • Troca de óleo/filtros → 12 MESES (Júnior 17/12) ou KM da O.S. + 10.000 (o que vier primeiro) → nt_jk_lembrete_revisao ({{2}} "troca de óleo").
    • Freio, suspensão, arrefecimento, correia, revisão geral → 12 meses → nt_jk_lembrete_revisao ({{2}} "revisão do freio"/"revisão do arrefecimento"/"revisão anual").
    • Garantia vencendo em 15 dias → nt_jk_garantia_fim.
    Conte pela data de ENTREGUE do Ultra Car. Pule quem já voltou depois, tem O.S. aberta/agendada, reclamação, Júnior direto/🔒, ou recebeu lembrete nos últimos 60 dias. Sem valor, sem desconto. Registre cada envio em `estado/reconquista.json` (campo "tipo": "30d" | "oleo" | "anual" | "garantia" | "reconquista"). Respondeu → atende, oferece horário (a partir das 9h), agenda = O.S. + RODÍZIO.
