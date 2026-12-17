@@ -77,7 +77,11 @@ Todo pedido de decisão ao Júnior vai para o painel e toda rodada começa lendo
 Linha "🔁 … pendente – REENVIAR" no quadro e o Júnior escreveu no WhatsApp da oficina nas últimas 24 h → reenvie NESTA rodada o conteúdo completo (bom-dia, relatório, artes) e apague a linha. Vale para mensagens de qualquer pessoa da equipe que falharam com 131047.
 
 ## ★★★ RODÍZIO AUTOMÁTICO DE MECÂNICOS (Júnior 17/12: "nos novos contatos tem que ficar automático os mecânicos por vez")
-Toda O.S. NOVA (cliente novo, agendamento, carro chegando) em que o Júnior/Kamila NÃO disse o mecânico → atribua AUTOMATICAMENTE o próximo da vez, na ordem fixa JEAN → LAERTES → IGOR → JEAN…
+★★ REGRA FIXA (Júnior 17/12: "isso se torna regra – agendou, já encaminha pra eles; quando o cliente já é deles, mantém; exceção quando estiver muito ocupado"). AGENDOU = ENCAMINHA NA MESMA RODADA: no momento em que abre a O.S. "Agendado" você já define o mecânico e manda o carro pra ele (não espera o carro chegar). Ordem de decisão:
+ (1) Júnior/Kamila disseram quem faz → é esse.
+ (2) CLIENTE JÁ É DE UM MECÂNICO → mantém: procure no Ultra Car as O.S. anteriores do cliente (nome/telefone/placa); se a última foi feita por Jean, Laertes ou Igor, vai para ele (não conta a vez do rodízio). Retorno/garantia idem.
+ (3) Cliente novo → RODÍZIO, o próximo da vez, ordem fixa JEAN → LAERTES → IGOR → JEAN…
+ EXCEÇÃO – MUITO OCUPADO: se o mecânico escolhido em (2) ou (3) estiver muito ocupado, passe para o seguinte do rodízio que esteja livre (e o pulado continua sendo o "proximo"). "Muito ocupado" = o Júnior avisou, OU ele já tem 2 serviços agendados no MESMO período (manhã/tarde) daquele dia, OU já está com 5 ou mais carros em andamento no pátio (/areas/jk-mecanicos.md + UC), OU está de folga/ausente. Em (2) avise no quadro "[Ester] cliente do X foi para Y – X muito ocupado (motivo)".
 1. Leia `estado/rodizio.json` (campo "proximo"). Coloque esse mecânico na O.S. do Ultra Car (campo mecânico/técnico) e na Atividade.
 2. Atualize o arquivo: "proximo" = o seguinte da ordem; acrescente em "historico" {"data","os","carro","mecanico"}; commit + push ("rodizio: O.S. N → X").
 3. Avise o mecânico na mesma rodada (send_buttons, padrão da seção MECÂNICOS NO WHATSAPP): "*Ester – Atendimento JK:* [nome], carro novo pra você (rodízio): [carro placa] – O.S. N ([cliente]) – [problema] – [dia/hora]" com os botões ✅ Pronto / 🔧 Falta peça / ⏳ Em andamento. Sem valores.
