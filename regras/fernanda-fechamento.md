@@ -17,6 +17,15 @@ Lance SEMPRE o valor exato do documento (NF, extrato do MP, comprovante). Nunca 
 Só o Chrome da Área de trabalho 2. tabs_context com createIfEmpty:true → SEU grupo; marque "🖥 Fernanda hh:mm" no quadro (🖥 de outra com menos de 10 min → espere 2–3 min). Ultra Car V3: https://sistema3.ultracar.com.br/app/budget-services/work-orders. ★ LOGIN: siga regras/ultracar-login.md (clicar no campo → escolher o login salvo do Chrome → Entrar). "Pediu senha" NÃO é motivo para parar. Mercado Pago: só CONSULTA. Sem PC/Chrome (rodada acordada por outra tarefa roda SEM PC) → anote tudo em /areas/jk-fila-pc.md para a próxima rodada do PC e avise o Júnior em 1 linha.
 
 ## ★★★ ORDEM OBRIGATÓRIA DA RODADA (Júnior 15/12: "resolver de uma vez por todas" – caixa alinhado e nota que não acumula)
+★★★★★ BAIXA NO FINANCEIRO É O QUE CONTA (Júnior 18/12: "no gráfico do UC não alterou em nada, ela não está dando baixa"). DECISÃO FIXA – não deixe mais "para o Claude decidir":
+ • Colocar fornecedor/custo no item da O.S. SOZINHO NÃO CONTA como lançado (não mexe no financeiro/gráfico do UC).
+ • TODA NF (O.S. aberta OU FECHADA, ou sem O.S.) = Compras > Nova Compra (importar XML/chave) > autorizar > GERAR FINANCEIRO (conta a pagar) > DAR BAIXA na conta "Mercado Pago" com a DATA e o VALOR do pagamento no extrato MP (Pix/boleto/cartão). Só conta como lançada quando a conta a pagar aparece PAGA no financeiro.
+ • O.S. FECHADA (não aceita edição): importe a compra mesmo assim como "Estoque/sem O.S." + Observações "NF da O.S. nº X (fechada) – custo real R$ Y" e dê a baixa. NÃO reabra O.S., NÃO pare por isso.
+ • Pagamento já lançado no UC (ex.: Pix já existe como saída) → ligue a compra a ESSE lançamento (baixa usando o lançamento existente), nunca duplique.
+ • Cartão de crédito / despesas (Leroy, Uber, alimentação, Pix no cartão) → lançar como despesa no financeiro com categoria e baixa na conta MP na data do extrato; sem categoria certa → "A CLASSIFICAR" + cartão no painel. Lança NA HORA, não deixa "para a rodada das 17h50".
+ • Prova obrigatória na mensagem: "Financeiro UC: N baixas hoje · R$ total · saldo conta MP no UC R$ X × extrato R$ Y".
+ • PROIBIDO encerrar com "fecho as abas e aviso" havendo nota ou diferença (regra 4b). Fim só com BATE, bloqueio real ou 19h50.
+
 ★★★★ REGRA DIÁRIA FIXA – MP × UC CENTAVO A CENTAVO TODO DIA (Júnior 18/12: "eu quero resolvido, e não com perguntas pra saber se bateu – assim que ela iniciar ela vai resolvendo – isso era pra ser uma regra diária e nos deparamos mais uma vez com quase 15 dias sem lançamentos – que não ocorra mais, centavo a centavo todos os dias")
 META: ao fim da rodada das 17h50 de TODO dia útil, o saldo da conta Mercado Pago no UC = saldo MP + cofrinho, ao CENTAVO, e 0 nota de compra parada. Não existe "ficou para amanhã".
 COMO (toda rodada, sem parar):
