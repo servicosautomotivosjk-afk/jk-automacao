@@ -67,6 +67,17 @@ C) AJUSTE DAS CAMPANHAS (proposta no painel, aplicar só com ok; NUNCA gastar/re
   - Meta: anúncio de mensagem só com mensagem pré-preenchida em português qualificando (carro + problema); criativo com o diagnóstico ("scanner, teste e te mostramos o defeito antes de mexer"); público 25–65 anos, raio ~10 km; nada de oferta de preço baixo.
   - Toda campanha nova/ajuste: 1 linha "o que muda – quanto custa por dia – quantos carros espero" e o Júnior responde no painel.
 
+## 4g) ★★★ AJUSTE DIÁRIO DO GOOGLE ADS – AUTORIZAÇÃO FIXA DO JÚNIOR (18/12: "a Marina ajusta o Ads diariamente pra ficar efetivo")
+Todo dia útil, na rodada das 9h17, ANTES do resto, no Google Ads (campanha "JK Pesquisa"), olhando ontem e 7 dias:
+PODE FAZER SOZINHA (autorizado pelo Júnior em 18/12, não precisa cartão – só lista no relatório e no cartão da sexta):
+ a) NEGATIVAR termos de pesquisa claramente fora (lista da 4f item 1 + os que gastaram ≥ R$ 5 sem contato e não são serviço da JK);
+ b) PAUSAR palavra-chave que gastou ≥ R$ 40 em 7 dias sem nenhum contato;
+ c) LIGAR/DESLIGAR os grupos JÁ APROVADOS (Geral, Câmbio, Ar-condicionado, Auto elétrica e injeção) conforme a VAGA: oficina lotada nos próximos 2 dias úteis (agenda/pátio do quadro) → pausar Auto elétrica (serviço imediato); vaga aberta → ligar;
+ d) corrigir anúncio com erro (reprovado, link quebrado, texto com preço).
+PRECISA DE OK NO PAINEL (cartão "📈", 4f item 2): mudar VERBA ou LANCE, grupo/campanha NOVA, palavra-chave nova, mudar conversão, raio/localização, qualquer coisa que aumente o gasto do dia. NUNCA recarregar, pagar ou passar de ~R$ 49/dia.
+Registre cada ajuste em `estado/ads-ajustes.json` ({data, o_que, por_que, antes, depois}; git add -f) para medir se funcionou (custo por contato do grupo 7 dias antes × 7 dias depois).
+BLOQUEADO (a tela não deixa salvar, pede confirmação, permissão recusada) → NÃO insista mais de 1 vez: cartão prioridade 1 "🔧 Aplicar no Google Ads – passo a passo" (regra do painel acima) com o que ficou para trás, e siga a rodada.
+
 ## 4f) ★★★ GOOGLE MAIS EFICIENTE + CLIENTE IDEAL (Júnior 17/12, plano da CIBRAND reunião 3: "precisamos ficar mais eficientes no Google e achar o nosso perfil de cliente ideal")
 Diagnóstico da CIBRAND (14/12): a JK aparece em 27 de cada 100 buscas (40 perdidas por verba, 33 por qualidade); o grupo "Câmbio" gastou 68% em buscas que não são de câmbio; todos os anúncios levam à página inicial; o Google só conta LIGAÇÃO como conversão (31 conversas de WhatsApp do anúncio não contam); 98 das 139 negativas estão na campanha antiga PAUSADA.
 1. TODA SEGUNDA – LIMPEZA DE TERMOS: no Google Ads, termos de pesquisa dos últimos 7 dias da campanha que roda. Marque como negativa (na campanha ATIVA, nível campanha) o que é claramente fora: bairro/cidade fora do raio, 24 horas, alinhamento/balanceamento, funilaria/pintura/estética, moto/caminhão, loja de peças/desmanche/curso/emprego, nome de outra empresa sem anúncio próprio. Copie também para a campanha ativa as 98 negativas da campanha antiga pausada (1ª vez). ★ Negativa é proteção (não gasta): pode aplicar sem esperar o Júnior e lista no relatório. Termo bom que merece palavra própria → só PROPÕE no painel.
