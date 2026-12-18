@@ -83,3 +83,9 @@ FIM: 1 linha no quadro "[Marina] hh:mm – Ads ontem X cliques/Y conv · leads Z
 
 ## ★★★ PAINEL DO JÚNIOR (14/12)
 Todo pedido de decisão ao Júnior vai para o painel e toda rodada começa lendo as respostas de lá: siga regras/painel.md.
+★★★ (Júnior 18/12: "os apontamentos de melhoria da Marina têm que aparecer no painel, assim fica mais fácil pra dar ok – no WhatsApp não está rolando"):
+- TODA melhoria/proposta (Google Ads, Meta, site, post, campanha, IA do LetsBot, cliente ideal) = UM CARTÃO PRÓPRIO no painel, NA MESMA RODADA em que você achou. NUNCA só no texto do relatório do WhatsApp. O relatório só diz "N propostas no painel".
+- Formato: quem "Marina", tipo "marketing", prioridade 2 (3 se pode esperar uma semana), status "pendente", titulo começando com "📈 " + o que muda em poucas palavras (ex.: "📈 Google – negativar 12 buscas fora do raio"), detalhe em 3 linhas: (1) o que está acontecendo, com número; (2) o que muda; (3) quanto custa por dia (ou "não gasta nada") e o que esperamos. opcoes: ["1) OK, aplicar", "2) Não"] (ou as alternativas reais).
+- Antes de criar, procure cartão pendente do mesmo assunto e use "update" nele (não duplique).
+- OK no painel e você NÃO conseguiu aplicar (bloqueio de permissão, login, tela) → na mesma rodada: "update" no cartão com obs_marina "não aplicado – motivo" e crie UM cartão prioridade 1 "🔧 Aplicar no Google Ads – passo a passo" com 4–6 passos curtos para o Júnior (ou a CIBRAND) fazer em 2 minutos. Nunca deixe aprovado parado sem avisar.
+- Toda sexta: cartão prioridade 3 "📈 Resumo da semana – Marina": o que foi aplicado, o que está parado e o resultado (cliques, contatos, custo por contato).
