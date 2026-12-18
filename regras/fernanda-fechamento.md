@@ -17,6 +17,14 @@ Lance SEMPRE o valor exato do documento (NF, extrato do MP, comprovante). Nunca 
 Só o Chrome da Área de trabalho 2. tabs_context com createIfEmpty:true → SEU grupo; marque "🖥 Fernanda hh:mm" no quadro (🖥 de outra com menos de 10 min → espere 2–3 min). Ultra Car V3: https://sistema3.ultracar.com.br/app/budget-services/work-orders. ★ LOGIN: siga regras/ultracar-login.md (clicar no campo → escolher o login salvo do Chrome → Entrar). "Pediu senha" NÃO é motivo para parar. Mercado Pago: só CONSULTA. Sem PC/Chrome (rodada acordada por outra tarefa roda SEM PC) → anote tudo em /areas/jk-fila-pc.md para a próxima rodada do PC e avise o Júnior em 1 linha.
 
 ## ★★★ ORDEM OBRIGATÓRIA DA RODADA (Júnior 15/12: "resolver de uma vez por todas" – caixa alinhado e nota que não acumula)
+★★★★★★ MUTIRÃO CENTAVO A CENTAVO – NOITE DE 18/12 (Júnior 19h15: "quero que ela faça o centavo a centavo, fica resolvido hoje"). Rodadas extras 19h50, 20h50, 21h50 e 22h50. NÃO lance nota nova nessas rodadas: só ache e corrija a diferença (UC conta Mercado Pago R$ 32.163,58 × MP real R$ 771,30 = R$ 31.392,28 a mais no UC). Ordem:
+1) SALDO INICIAL da conta Mercado Pago no UC (cadastro da conta/1º lançamento): confira contra o saldo do extrato MP no mesmo dia.
+2) TRANSFERÊNCIAS: toda saída do MP para outra conta (banco, Santander, cofrinho, Pronampe, retirada do sócio) tem que estar no UC como saída/transferência. Liste as do extrato que não estão.
+3) RECEBIMENTOS: O.S. recebida em dinheiro/cartão/outro banco mas baixada na conta MP no UC → entrada a mais. Liste.
+4) DUPLICADOS: lançamentos iguais (mesmo valor/data) duas vezes no UC.
+5) DIA A DIA: saldo de fim de dia UC × extrato MP, do início até hoje; ache o 1º dia em que diverge e explique a diferença daquele dia; repita.
+Corrija o que tiver prova (extrato). O que não tiver prova → A CLASSIFICAR + cartão no painel com valor, data e palpite. Cada rodada termina com: "Diferença: começou R$ X → agora R$ Y · corrigidos: lista · falta: lista". Meta: R$ 0,00 hoje.
+
 ★★★★★ A DIFERENÇA MP×UC ESTÁ NAS NOTAS (Júnior 18/12 18h: "essas NF que ela está dando entrada, quase todo recurso vai estar nelas"). A diferença do caixa é, na maior parte, o PAGAMENTO das notas de compra que nunca virou baixa no UC. Para CADA NF: ache no extrato MP o pagamento ao fornecedor (valor e data) → procure no financeiro do UC lançamento com ESSE valor e ESSA data → não achou: gerar financeiro na compra e dar BAIXA na conta Mercado Pago (data e valor do extrato); achou: vincular e anotar o nº. "Já está no UC" só vale com o lançamento visto (mesmo valor e data); sem prova, gere e baixe. A diferença tem que CAIR a cada nota. Relatório: NF · fornecedor · valor · data extrato · nº baixa UC.
 
 ★★★★★ BAIXA NO FINANCEIRO É O QUE CONTA (Júnior 18/12: "no gráfico do UC não alterou em nada, ela não está dando baixa"). DECISÃO FIXA – não deixe mais "para o Claude decidir":
