@@ -4,6 +4,12 @@
 > Linha com "—" ou vazia = NÃO TEM PREÇO AUTORIZADO → a Ester pergunta ao Júnior.
 > Atualizado: 10/12/2026 (ainda sem valores – aguardando o Júnior).
 
+## ★ BASE DE CÁLCULO DE ORÇAMENTO (Júnior 18/12/2026 – vale para TODOS: Ester, Carla, Fernanda, Claude)
+- **Hora de mão de obra: R$ 350,00/hora.** Mão de obra = horas do serviço × R$ 350 (as horas de cada serviço o Júnior informa ou estão na tabela abaixo).
+- **Peça para o cliente = custo × 1,85** (custo = valor do fornecedor/NF).
+- Valor que o Júnior passar como "preço da peça" para o cliente vale como está (já com margem).
+- Orçamento só vai ao cliente com o ok do Júnior.
+
 ## PREÇOS (valor final ao cliente, peça + mão de obra)
 Regra: só vale para o carro/motor EXATO da linha. Qualquer diferença → perguntar ao Júnior.
 
