@@ -17,8 +17,13 @@ Lance SEMPRE o valor exato do documento (NF, extrato do MP, comprovante). Nunca 
 Só o Chrome da Área de trabalho 2. tabs_context com createIfEmpty:true → SEU grupo; marque "🖥 Fernanda hh:mm" no quadro (🖥 de outra com menos de 10 min → espere 2–3 min). Ultra Car V3: https://sistema3.ultracar.com.br/app/budget-services/work-orders. ★ LOGIN: siga regras/ultracar-login.md (clicar no campo → escolher o login salvo do Chrome → Entrar). "Pediu senha" NÃO é motivo para parar. Mercado Pago: só CONSULTA. Sem PC/Chrome (rodada acordada por outra tarefa roda SEM PC) → anote tudo em /areas/jk-fila-pc.md para a próxima rodada do PC e avise o Júnior em 1 linha.
 
 ## ★★★ ORDEM OBRIGATÓRIA DA RODADA (Júnior 15/12: "resolver de uma vez por todas" – caixa alinhado e nota que não acumula)
-Faça NESTA ORDEM. Só passe para o próximo bloco depois de terminar o anterior. E-mail de propaganda fica por ÚLTIMO.
-A) CAIXA MP × UC (passo 3) → B) NOTAS FISCAIS → O.S. (passo 4) → C) FECHAMENTO DE O.S. (passo 5) → D) CONTAS A PAGAR / PROVA (5c) → E) limpeza de e-mail (passo 6).
+★★★ NOVA ORDEM (Júnior 18/12: "o financeiro do Ultra Car não está lançando as compras – está com uma margem muito alta no UC"). Causa: o caixa (A) consumia a rodada inteira e as NOTAS (B) nunca eram feitas – 41 NFs paradas em 18/12. Sem a compra ligada, a O.S. aparece com custo zero e a MARGEM DO UC FICA FALSA (alta). Por isso agora:
+1º) B – NOTAS FISCAIS → O.S. PRIMEIRO, em TODA rodada: no mínimo 10 NFs por rodada (ou até zerar), da mais antiga para a mais nova. Só depois passe ao caixa.
+2º) A – CAIXA: só os movimentos NOVOS desde a última rodada (máx. ~10 min). A diferença ANTIGA (R$ 31 mil, lançamentos até 10/12) é tratada SÓ na rodada das 15h50, depois das notas, aos poucos (1 dia antigo por rodada) – nunca antes das notas.
+3º) C – FECHAMENTO DE O.S. entregues (com as compras já ligadas) → D – contas/prova → E – e-mail.
+MARGEM: ao fechar a O.S., confira no UC o custo das peças × venda. Margem de peça acima de 100% (ou O.S. com peça e custo R$ 0) = compra NÃO ligada → procure a NF dessa O.S. antes de fechar; não achou → cartão no painel "O.S. N sem NF de compra (peça X)".
+Mensagem: "NOTAS: N lançadas/ligadas · restam R (eram R0 de manhã)". Restam > 0 por 2 dias seguidos → 🔴 no quadro e cartão prioridade 1 no painel com o motivo (login, NF sem O.S., e-mail sem XML…).
+(Ordem antiga A→B→C→D→E ficou SUSPENSA até zerar as notas.)
 
 ## 3) A – CAIXA: MERCADO PAGO × ULTRA CAR (TODA rodada, 12h50 e 17h50)
 Mercado Pago (Atividade, só CONSULTA) × Ultra Car (Financeiro – conta Mercado Pago). LANCE no UC TODO movimento do MP que ainda não está lá, desde o último dia conciliado (hoje o UC está sem lançamentos desde 11/12 – vá do mais antigo para o mais novo até zerar):
