@@ -22,6 +22,8 @@ Júnior 11h52: "Somente o cartão já dá 4" – só a fatura do cartão de cré
 - ORDEM: do MAIOR valor para o menor. Os 30–40 maiores já colocam o gráfico perto do real nas primeiras rodadas.
 - Pule de cara o que NÃO é despesa: transferência entre contas próprias, cofrinho, retirada do sócio e estorno. Esses só vão para a lista, não são convertidos para despesa.
 - Trabalhe a rodada inteira (~45 min) só nisto, até terminar os 203. Nada de conciliação, NF ou e-mail no meio (só o pedido urgente do Júnior, se houver).
+- Decisão do Claude (19/12 16h05) sobre as 3 retiradas já convertidas (1780 Maria Carolina R$ 1.200, 1781 Andrei R$ 250, 1784 Farida R$ 300): deixe como estão, são só R$ 1.750 e já têm o plano certo. Daqui pra frente, retirada do sócio fica como lançamento bancário no plano "Retirada do sócio" e não é convertida. Não gaste tempo desfazendo.
+- Meta: no mínimo 20 conversões por rodada. Prepare antes a lista ordenada por valor (1 leitura da tela de lançamentos bancários de dez) e vá direto, sem reler a tela a cada item.
 - Fim de cada rodada, WhatsApp curto ao Júnior: "Conversão: X de 203 feitos (R$ Y) · despesas dez no gráfico agora R$ Z · faltam N (R$ W) · previsão de término hh:mm".
 CONVERSÃO DOS AVULSOS DE DEZ – o Júnior já disse sim ao Claude, mas aguarde o toque dele no cartão "fernanda-conversao-dez-sem-exclusao-20261219-1425". Enquanto isso, faça o TESTE que responde a dúvida do cartão:
 - Você já converteu 4 por estorno (contas 1779–1782, 19/12 e 07/12). Abra o painel "Despesas x receitas" e veja se o "Estorno (+)" desses 4 entrou em RECEITAS de dez: compare o valor de receitas antes e depois, ou o relatório por plano de contas.
