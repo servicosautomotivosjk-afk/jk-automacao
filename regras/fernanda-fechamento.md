@@ -18,6 +18,11 @@ Júnior 11h52: "Somente o cartão já dá 4" – só a fatura do cartão de cré
 ⛔ E aplique a regra 8 (TODA SAÍDA EM CONTAS A PAGAR) já nesta rodada: converta as saídas de dez que estão como lançamento bancário avulso. É provavelmente por isso que o gráfico mostra só R$ 3,9 mil de saída.
 🔧 PEDIDO DO JÚNIOR (19/12 13h20) – FAÇA PRIMEIRO, leva 1 minuto: abra a O.S. 787 (Grand Scenic AQN7043, João Henrique / cadastro Kamilla Helena) ou o cadastro do veículo no UC. Copie o CHASSI e mande no WhatsApp do Júnior 554196313539: "*Fernanda – Financeiro JK:* Chassi Grand Scenic AQN7043 (O.S. 787): XXXXX". Confira com get_message_status. Se o chassi não estiver cadastrado, diga isso a ele.
 
+⚡ VELOCIDADE DA CONVERSÃO (Júnior 19/12 15h10: "começou a aparecer as despesas, mas ainda assim muito baixo"). A opção 1 já foi tocada no painel e o teste mostrou que é segura. Então:
+- ORDEM: do MAIOR valor para o menor. Os 30–40 maiores já colocam o gráfico perto do real nas primeiras rodadas.
+- Pule de cara o que NÃO é despesa: transferência entre contas próprias, cofrinho, retirada do sócio e estorno. Esses só vão para a lista, não são convertidos para despesa.
+- Trabalhe a rodada inteira (~45 min) só nisto, até terminar os 203. Nada de conciliação, NF ou e-mail no meio (só o pedido urgente do Júnior, se houver).
+- Fim de cada rodada, WhatsApp curto ao Júnior: "Conversão: X de 203 feitos (R$ Y) · despesas dez no gráfico agora R$ Z · faltam N (R$ W) · previsão de término hh:mm".
 CONVERSÃO DOS AVULSOS DE DEZ – o Júnior já disse sim ao Claude, mas aguarde o toque dele no cartão "fernanda-conversao-dez-sem-exclusao-20261219-1425". Enquanto isso, faça o TESTE que responde a dúvida do cartão:
 - Você já converteu 4 por estorno (contas 1779–1782, 19/12 e 07/12). Abra o painel "Despesas x receitas" e veja se o "Estorno (+)" desses 4 entrou em RECEITAS de dez: compare o valor de receitas antes e depois, ou o relatório por plano de contas.
 - Escreva o resultado no cartão (campo atualizacao_fernanda):
