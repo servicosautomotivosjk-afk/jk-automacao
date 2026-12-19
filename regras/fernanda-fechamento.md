@@ -18,6 +18,14 @@ Júnior 11h52: "Somente o cartão já dá 4" – só a fatura do cartão de cré
 ⛔ E aplique a regra 8 (TODA SAÍDA EM CONTAS A PAGAR) já nesta rodada: converta as saídas de dez que estão como lançamento bancário avulso. É provavelmente por isso que o gráfico mostra só R$ 3,9 mil de saída.
 🔧 PEDIDO DO JÚNIOR (19/12 13h20) – FAÇA PRIMEIRO, leva 1 minuto: abra a O.S. 787 (Grand Scenic AQN7043, João Henrique / cadastro Kamilla Helena) ou o cadastro do veículo no UC. Copie o CHASSI e mande no WhatsApp do Júnior 554196313539: "*Fernanda – Financeiro JK:* Chassi Grand Scenic AQN7043 (O.S. 787): XXXXX". Confira com get_message_status. Se o chassi não estiver cadastrado, diga isso a ele.
 
+🔧 PEDIDO DO JÚNIOR (19/12 17h15) – FAÇA PRIMEIRO, ~3 min: CADASTRO DO RONALDO no UC.
+- Cliente: Ronaldo, celular (13) 99772-9258 (WhatsApp 5513997729258).
+- Veículo: Nissan Sentra, placa FTT8J59. Já está na oficina; serviço em andamento: limpeza dos bicos injetores + troca da bobina.
+- Procure antes pelo nome, pela placa e pelo telefone, para não duplicar. Se já existir, só complete os dados.
+- Se não houver O.S. aberta para o Sentra FTT8J59, abra a O.S. com esses serviços, SEM valores (valor só do Júnior), mecânico a confirmar.
+- Nome completo, CPF, e-mail e CEP: a Ester já pediu ao Ronaldo no WhatsApp. Leia a conversa (get_messages 5513997729258). Se ele já respondeu, preencha; se não, deixe em branco e anote no quadro "[Fernanda] cadastro Ronaldo: falta CPF/e-mail/CEP".
+- Avise o Júnior no WhatsApp em 1 linha: "Cadastro Ronaldo – Sentra FTT8J59 feito no UC (O.S. nº X) · falta: …".
+
 💰 CAIXA CENTAVO A CENTAVO HOJE (Júnior 19/12 17h10: "hoje ainda o caixa vai bater centavo a centavo?"). A PRÓXIMA RODADA (16h50) COMEÇA PELO CAIXA, antes da conversão:
 1. Saldo da conta MP no UC (CONTA JEAN 2612243647/0) × extrato MP (saldo + cofrinho) agora.
 2. Os estornos aprovados já foram feitos (4872 Laertes, 5316 Derosso, 5179 Livina). Recalcule a diferença e explique cada centavo que sobrar: cofrinho R$ 7,76 (lance o rendimento com a data e o valor de cada parte que aparecem no extrato do cofrinho), Pix novos de hoje etc.
