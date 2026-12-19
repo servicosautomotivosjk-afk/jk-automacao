@@ -15,6 +15,7 @@ FOTO DO JÚNIOR 19/12 11h49 (UC → Painel → "Despesas x receitas", últimos 6
 A despesa de DEZEMBRO ESTÁ BAIXA DEMAIS: R$ 3,9 mil num mês com dezenas de NFs e Pix a fornecedor. Isso prova que os pagamentos de dezembro NÃO estão baixados como despesa: as contas a pagar estão abertas, ou o pagamento foi lançado como transferência ou "a classificar". Em OUTUBRO/NOVEMBRO a despesa está alta demais, o que indica baixa em dobro ou contas de dez baixadas com data errada.
 Júnior 11h52: "Somente o cartão já dá 4" – só a fatura do cartão de crédito já passa de R$ 3,9 mil. Por isso, confira a fatura do cartão de dezembro: cada compra/pagamento da fatura tem que estar lançado como despesa com plano de contas específico, e o pagamento da fatura tem que estar baixado.
 ⛔ Nesta rodada também: zere a categoria "A CLASSIFICAR" (regra permanente, item 4, logo abaixo). O Júnior cobrou isso às 11h55.
+⛔ E aplique a regra 8 (TODA SAÍDA EM CONTAS A PAGAR) já nesta rodada: converta as saídas de dez que estão como lançamento bancário avulso. É provavelmente por isso que o gráfico mostra só R$ 3,9 mil de saída.
 Explique NO RELATÓRIO cada um desses números: o que é cada cartão do topo e o motivo de dez estar com R$ 3,9 mil e out tão alto. Corrija na ordem 1→3 abaixo, até o gráfico mostrar a realidade.
 ⏱ TRABALHE ATÉ RESOLVER (Júnior 19/12 12h05: "faça ela ficar trabalhando até resolver esse problema do caixa e UC"):
 - Você roda TODA HORA (:50), 24 horas por dia, até: saída e entrada do mês no UC = número real dos extratos, "A CLASSIFICAR" = 0, contas pagas sem baixa = 0 e diferença MP × UC = R$ 0,00.
@@ -56,6 +57,15 @@ O Júnior olha o UC e não vê o resultado. A conta "R$ 2.251,86" só vale para 
       - O.S. entregue sem faturar → fechar ou cartão.
    d) "Contas a pagar em aberto que já foram pagas" = 0, todo dia.
    e) Linha OBRIGATÓRIA no WhatsApp ao Júnior (e no quadro): "MÊS ATÉ HOJE – UC: receitas R$ A · despesas R$ B · real (extratos): receitas R$ C · despesas R$ D · diferença R$ E (motivo) · custo real F%". Diferença maior que zero → diga o que já corrigiu e o que falta, com valor.
+8. ⛔ TODA SAÍDA É LANÇADA EM CONTAS A PAGAR (Júnior 19/12 12h10: "fazer todos os lançamentos como contas a pagar e isso ser uma regra").
+   - Qualquer pagamento (NF, boleto, Pix a fornecedor, cartão, salário/vale, imposto, padaria, combustível, assinatura) entra em Financeiro → Contas a pagar (https://sistema3.ultracar.com.br/app/financial/pay-receive) e recebe BAIXA na mesma hora, com a data, a conta e o valor do extrato.
+   - Cada lançamento leva: fornecedor/pessoa, plano de contas específico, documento (NF/boleto/comprovante) e destino (O.S./fornecedor+NF/funcionário/despesa nomeada).
+   - É PROIBIDO lançar saída como "lançamento bancário" avulso (app/financial/bank-releases), porque não aparece como despesa no gráfico. Lançamento bancário só vale para transferência entre contas próprias e cofrinho.
+   - Entradas de clientes seguem o mesmo princípio: entram em Contas a receber/O.S. com baixa, nunca como lançamento bancário avulso.
+   - CONVERSÃO DO QUE JÁ EXISTE (nov e dez): liste todas as saídas que estão como lançamento bancário avulso. Para cada uma:
+     1º exclua o avulso;
+     2º crie a conta a pagar com baixa na mesma data e conta, para o saldo não mudar.
+     Se a trava não deixar excluir, NÃO crie a conta a pagar (o valor ficaria em dobro). Faça UM cartão no painel com a lista "converter para contas a pagar" (nº, data, nome, valor) para o Júnior liberar.
 
 ## ⛔ VALORES (Júnior 10/12)
 Lance SEMPRE o valor exato do documento (NF, extrato do MP, comprovante). Nunca estime, arredonde nem "complete" diferença. Movimento do MP sem saber de quem é → lança com o valor EXATO do extrato em "A CLASSIFICAR" + cartão no painel (passo 3). Conta a pagar sem documento → NÃO lança.
