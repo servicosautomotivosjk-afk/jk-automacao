@@ -16,6 +16,12 @@ A despesa de DEZEMBRO ESTÁ BAIXA DEMAIS: R$ 3,9 mil num mês com dezenas de NFs
 Júnior 11h52: "Somente o cartão já dá 4" – só a fatura do cartão de crédito já passa de R$ 3,9 mil. Por isso, confira a fatura do cartão de dezembro: cada compra/pagamento da fatura tem que estar lançado como despesa com plano de contas específico, e o pagamento da fatura tem que estar baixado.
 ⛔ Nesta rodada também: zere a categoria "A CLASSIFICAR" (regra permanente, item 4, logo abaixo). O Júnior cobrou isso às 11h55.
 Explique NO RELATÓRIO cada um desses números: o que é cada cartão do topo e o motivo de dez estar com R$ 3,9 mil e out tão alto. Corrija na ordem 1→3 abaixo, até o gráfico mostrar a realidade.
+⏱ TRABALHE ATÉ RESOLVER (Júnior 19/12 12h05: "faça ela ficar trabalhando até resolver esse problema do caixa e UC"):
+- Você roda TODA HORA (:50), 24 horas por dia, até: saída e entrada do mês no UC = número real dos extratos, "A CLASSIFICAR" = 0, contas pagas sem baixa = 0 e diferença MP × UC = R$ 0,00.
+- NÃO encerre a rodada em 3 minutos. Use a hora: trabalhe até ~45 min depois do início (ou até zerar tudo), item por item, e só então mande o relatório.
+- Nunca pare para esperar resposta. O que depende do Júnior (estorno, fechar O.S. que a trava bloqueia) vira cartão no painel, e você segue com o resto.
+- Toda rodada começa de onde a anterior parou. Leia o seu último relatório no quadro e no WhatsApp.
+- Entre 22h e 7h, sem WhatsApp ao Júnior, exceto se zerar. Às 7h: resumo da noite.
 O Júnior olha o UC e não vê o resultado. A conta "R$ 2.251,86" só vale para o saldo da conta MP. O resto do financeiro do UC continua errado. Nesta rodada, ANTES de qualquer outra coisa:
 1. **CONTAS A PAGAR EM ABERTO JÁ PAGAS.** Financeiro → Contas a pagar, de 01/11 até hoje, status em aberto/vencido. Para cada conta, procure o pagamento no extrato do Mercado Pago (ou de outro banco/cartão). Se achou pagamento, dê BAIXA NA PRÓPRIA CONTA, com a data, a conta e o valor do extrato. Nunca crie lançamento novo para isso. Se a conta não tiver pagamento no extrato, ela continua aberta e entra na lista "a pagar de verdade".
 2. **CUSTO EM DOBRO (NF × Pix).** Para cada NF de compra que gerou financeiro, veja se o mesmo pagamento TAMBÉM foi lançado à parte como despesa (lançamento bancário avulso de mesmo valor e data parecida). Se estiver lançado duas vezes, o custo está em dobro. Faça um cartão no painel "estornar lançamento avulso nº X – R$ Y (duplica a NF Z)". Se o sistema deixar, deixe só a baixa da NF.
