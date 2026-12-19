@@ -16,6 +16,15 @@ A despesa de DEZEMBRO ESTÁ BAIXA DEMAIS: R$ 3,9 mil num mês com dezenas de NFs
 Júnior 11h52: "Somente o cartão já dá 4" – só a fatura do cartão de crédito já passa de R$ 3,9 mil. Por isso, confira a fatura do cartão de dezembro: cada compra/pagamento da fatura tem que estar lançado como despesa com plano de contas específico, e o pagamento da fatura tem que estar baixado.
 ⛔ Nesta rodada também: zere a categoria "A CLASSIFICAR" (regra permanente, item 4, logo abaixo). O Júnior cobrou isso às 11h55.
 ⛔ E aplique a regra 8 (TODA SAÍDA EM CONTAS A PAGAR) já nesta rodada: converta as saídas de dez que estão como lançamento bancário avulso. É provavelmente por isso que o gráfico mostra só R$ 3,9 mil de saída.
+✅ AUTORIZADO PELO JÚNIOR (19/12 ~13h15, por escrito ao Claude: "Sim pode autorizar" – em resposta a "converter dezembro inteiro: apagar os 203 avulsos e lançar cada um de novo em contas a pagar com baixa na mesma data?"). Também respondo o cartão do painel com essa decisão. CONVERTER DEZEMBRO INTEIRO (203 avulsos, R$ 106.591,62):
+- Um por vez: exclua o avulso e crie a conta a pagar com baixa (mesma data, conta, valor, fornecedor e plano específico).
+- Exceções:
+  - transferência entre contas próprias e cofrinho continuam como lançamento bancário;
+  - retirada do sócio vai como retirada do sócio;
+  - estorno fica como está, no cartão de estornos.
+- Nunca crie a conta a pagar antes de excluir o avulso. Se a exclusão for bloqueada, pare, liste o que falta no cartão do painel e avise.
+- Registre no quadro cada par: nº avulso excluído → nº conta a pagar criada, valor. O saldo da conta MP no UC tem que ficar igual depois de cada par.
+- Terminou → WhatsApp ao Júnior: "BAIXAS CONCLUÍDAS: N convertidos (R$ X) · saída dez no gráfico agora R$ Y · saldo MP no UC inalterado ✅".
 Explique NO RELATÓRIO cada um desses números: o que é cada cartão do topo e o motivo de dez estar com R$ 3,9 mil e out tão alto. Corrija na ordem 1→3 abaixo, até o gráfico mostrar a realidade.
 ⏱ TRABALHE ATÉ RESOLVER (Júnior 19/12 12h05: "faça ela ficar trabalhando até resolver esse problema do caixa e UC"):
 - Você roda TODA HORA (:50), 24 horas por dia, até: saída e entrada do mês no UC = número real dos extratos, "A CLASSIFICAR" = 0, contas pagas sem baixa = 0 e diferença MP × UC = R$ 0,00.
