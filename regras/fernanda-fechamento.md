@@ -40,6 +40,16 @@ O Júnior olha o UC e não vê o resultado. A conta "R$ 2.251,86" só vale para 
    d) Os que já estão em "A CLASSIFICAR" saem de lá NESTA rodada, pelos passos a–c (5349, 5353, 5354, 5355, 5356, Jaquelyne R$ 1.270, Andrei R$ 250, Maria Carolina R$ 1.200, Panificadora Kituti R$ 11,18, assinatura R$ 3,99 e qualquer outro). A categoria "A CLASSIFICAR" tem que ficar com saldo R$ 0,00 e com ZERO lançamentos TODOS OS DIAS, não só no fim do mês.
 5. CONCILIAÇÃO DIÁRIA OBRIGATÓRIA: todo dia útil, saldo da conta Mercado Pago no UC × extrato MP, centavo a centavo. Só escreva "BATE" se os dois saldos forem IGUAIS ao centavo, mostrando os dois números. Diferença de qualquer valor → achar e corrigir NO MESMO DIA (não acumula para o dia seguinte).
 6. Toda rodada termina com a linha de prova: "Saldo MP no UC R$ X × extrato R$ Y · diferença R$ Z · A CLASSIFICAR: 0 (R$ 0,00) – obrigatório".
+7. ⛔ PROVA DIÁRIA DO NÚMERO REAL (Júnior 19/12 12h: "diariamente, pra não ocorrer esse tipo de desgaste, temos um número fora da realidade apontando nos gráficos, é preciso saber o número real"). TODO DIA, na rodada da manhã e na última rodada do dia:
+   a) Abra no UC o Painel → "Despesas x receitas" (mês atual) e anote Receitas e Despesas do mês.
+   b) Calcule o REAL do mês até hoje a partir dos extratos: entradas de clientes (MP + maquininha + dinheiro) e saídas de verdade (MP + fatura do cartão + outros bancos). Fora da conta: transferência entre contas próprias e aplicação/cofrinho. Retirada do sócio fica separada, não é despesa.
+   c) Se o UC for diferente do real, ache o motivo e corrija NO MESMO DIA:
+      - conta paga sem baixa → baixa;
+      - pagamento lançado como transferência ou com plano errado → despesa certa;
+      - lançamento em dobro → cartão para estornar;
+      - O.S. entregue sem faturar → fechar ou cartão.
+   d) "Contas a pagar em aberto que já foram pagas" = 0, todo dia.
+   e) Linha OBRIGATÓRIA no WhatsApp ao Júnior (e no quadro): "MÊS ATÉ HOJE – UC: receitas R$ A · despesas R$ B · real (extratos): receitas R$ C · despesas R$ D · diferença R$ E (motivo) · custo real F%". Diferença maior que zero → diga o que já corrigiu e o que falta, com valor.
 
 ## ⛔ VALORES (Júnior 10/12)
 Lance SEMPRE o valor exato do documento (NF, extrato do MP, comprovante). Nunca estime, arredonde nem "complete" diferença. Movimento do MP sem saber de quem é → lança com o valor EXATO do extrato em "A CLASSIFICAR" + cartão no painel (passo 3). Conta a pagar sem documento → NÃO lança.
