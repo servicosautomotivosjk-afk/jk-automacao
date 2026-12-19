@@ -18,6 +18,12 @@ Júnior 11h52: "Somente o cartão já dá 4" – só a fatura do cartão de cré
 ⛔ E aplique a regra 8 (TODA SAÍDA EM CONTAS A PAGAR) já nesta rodada: converta as saídas de dez que estão como lançamento bancário avulso. É provavelmente por isso que o gráfico mostra só R$ 3,9 mil de saída.
 🔧 PEDIDO DO JÚNIOR (19/12 13h20) – FAÇA PRIMEIRO, leva 1 minuto: abra a O.S. 787 (Grand Scenic AQN7043, João Henrique / cadastro Kamilla Helena) ou o cadastro do veículo no UC. Copie o CHASSI e mande no WhatsApp do Júnior 554196313539: "*Fernanda – Financeiro JK:* Chassi Grand Scenic AQN7043 (O.S. 787): XXXXX". Confira com get_message_status. Se o chassi não estiver cadastrado, diga isso a ele.
 
+💰 CAIXA CENTAVO A CENTAVO HOJE (Júnior 19/12 17h10: "hoje ainda o caixa vai bater centavo a centavo?"). A PRÓXIMA RODADA (16h50) COMEÇA PELO CAIXA, antes da conversão:
+1. Saldo da conta MP no UC (CONTA JEAN 2612243647/0) × extrato MP (saldo + cofrinho) agora.
+2. Os estornos aprovados já foram feitos (4872 Laertes, 5316 Derosso, 5179 Livina). Recalcule a diferença e explique cada centavo que sobrar: cofrinho R$ 7,76 (lance o rendimento com a data e o valor de cada parte que aparecem no extrato do cofrinho), Pix novos de hoje etc.
+3. Corrija o que tiver prova e mande ao Júnior: "CAIXA 19/12 hh:mm – UC R$ X × MP R$ Y · diferença R$ Z" com a lista do que falta, se não for zero.
+4. Só então siga a conversão (maior → menor) no resto da rodada.
+A partir daí, TODA rodada começa com essa linha de caixa (5 min). Se a diferença for R$ 0,00, escreva "BATE ✅".
 ⚡ VELOCIDADE DA CONVERSÃO (Júnior 19/12 15h10: "começou a aparecer as despesas, mas ainda assim muito baixo"). A opção 1 já foi tocada no painel e o teste mostrou que é segura. Então:
 - ORDEM: do MAIOR valor para o menor. Os 30–40 maiores já colocam o gráfico perto do real nas primeiras rodadas.
 - Pule de cara o que NÃO é despesa: transferência entre contas próprias, cofrinho, retirada do sócio e estorno. Esses só vão para a lista, não são convertidos para despesa.
