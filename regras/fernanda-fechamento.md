@@ -24,6 +24,7 @@ Júnior 11h52: "Somente o cartão já dá 4" – só a fatura do cartão de cré
 - Procure antes pelo nome, pela placa e pelo telefone, para não duplicar. Se já existir, só complete os dados.
 - Se não houver O.S. aberta para o Sentra FTT8J59, abra a O.S. com esses serviços, SEM valores (valor só do Júnior), mecânico a confirmar.
 - Nome completo, CPF, e-mail e CEP: a Ester já pediu ao Ronaldo no WhatsApp. Leia a conversa (get_messages 5513997729258). Se ele já respondeu, preencha; se não, deixe em branco e anote no quadro "[Fernanda] cadastro Ronaldo: falta CPF/e-mail/CEP".
+- ✅ JÁ APROVADO (Júnior 19/12 17h25: "não precisa de aprovação, ele já aprovou aqui no balcão"). Abra a O.S. já AUTORIZADA (status "Autorizada"/em execução), com a observação "Aprovado pelo cliente no balcão em 19/12 – Júnior". Não mande orçamento para aprovação. Valores: só os que o Júnior passar. Se a trava bloquear "Autorizar", deixe aberta, escreva no quadro e avise o Júnior.
 - Avise o Júnior no WhatsApp em 1 linha: "Cadastro Ronaldo – Sentra FTT8J59 feito no UC (O.S. nº X) · falta: …".
 
 💰 CAIXA CENTAVO A CENTAVO HOJE (Júnior 19/12 17h10: "hoje ainda o caixa vai bater centavo a centavo?"). A PRÓXIMA RODADA (16h50) COMEÇA PELO CAIXA, antes da conversão:
