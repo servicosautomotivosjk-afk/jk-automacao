@@ -20,6 +20,14 @@ RESPOSTAS JÁ DADAS NO PAINEL E AINDA NÃO EXECUTADAS – faça TODAS nesta roda
 8. Os 4 "grandes pulados" (R$ 18.182,10) já têm resposta (itens 1–3 acima e Vilagge) – converta.
 9. Pix R$ 285 Lourdes Gipiella (19/12) – Júnior respondeu no chat 20/12 "Isso": É a comissão do Laertes na O.S. 804. Lance/ajuste como comissão Laertes O.S. 804 (conta a pagar baixada). Nenhuma pergunta aberta.
 
+## ✅ RODADA 07h50 20/12 FEZ AS RESPOSTAS. PRÓXIMAS RODADAS:
+- Caixa MP × UC TODA rodada, domingo também (é a 1ª linha da rodada).
+- Brazilian compra 1098 está na O.S. 683 – o Júnior disse Grand Scenic João (O.S. 787): cancele e refaça a compra na 787 (escrituração autorizada).
+- Lourdes R$ 285 = comissão Laertes O.S. 804 (item 9 abaixo) – faça se ainda não fez.
+- S8 R$ 2.024 (O.S. 793), JCT R$ 350, Jaquelyne R$ 1.270 e os ~15 avulsos pequenos: termine. Procure resposta no painel/quadro antes de qualquer pergunta.
+- Ford Ka 794: o Júnior mandou "dar baixa (entregue)". Se não era garantia, corrija o fechamento como pago normal conforme os recebimentos dela.
+- KM de saída da 794 e KM da 805: pegue no quadro/LetsBot com a Ester.
+
 ## 🎯 CAIXA 19/12 BATEU ✅ (UC R$ 1.083,30 = MP R$ 973,98 + cofrinho R$ 109,32). AGORA SÓ CONVERSÃO.
 Cada rodada: 1) confira em 2 min que o caixa continua batendo (Pix novos → conta a pagar baixada); 2) o RESTO da rodada é conversão dos avulsos de dezembro, do maior para o menor, meta ≥ 20 por rodada. Rodada com 0 conversões não é aceitável. Fornecedor sem cadastro (lava-car, Suhai, Fabrisul) → cadastre e converta. FATURA DO CARTÃO (5387, 5389, 5400…): o pagamento da fatura NÃO vira despesa (seria dobro). Fica como transferência MP → cartão. Em troca, cada COMPRA da fatura de dezembro tem que estar em contas a pagar (Júnior: "somente o cartão já dá 4"). Confira a fatura item a item e lance o que faltar.
 AVULSOS GRANDES: DH Pilon, Marlene, Booster e Christian (5393/5391/5396/5398) JÁ SÃO de contas a pagar (1794/1793/1796/1797) – correto não converter (obrigada por conferir). Compass/Nina R$ 5.000 (5380) espera o Júnior. Retiradas (Katia, Andrei, Rudegon, Sutiro, Elcio, Oraci) não se convertem.
