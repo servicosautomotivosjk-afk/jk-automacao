@@ -28,6 +28,13 @@ RESPOSTAS JÁ DADAS NO PAINEL E AINDA NÃO EXECUTADAS – faça TODAS nesta roda
 - Ford Ka 794: o Júnior mandou "dar baixa (entregue)". Se não era garantia, corrija o fechamento como pago normal conforme os recebimentos dela.
 - KM de saída da 794 e KM da 805: pegue no quadro/LetsBot com a Ester.
 
+## 📌 20/12 09h50 – caixa BATE ✅ (UC R$ 1.003,56 = MP 758,79 + cofrinho 244,77). Regras novas:
+- Antes de converter um avulso, procure conta a pagar ABERTA com mesmo valor/data (caso Serve Beer 1820). Se existir: anule o avulso e baixe a CP existente.
+- Gasto que segue padrão já respondido (Netflix/Paramount = oficina; farmácia = pessoal; Uber/99 = transporte oficina; lanche = oficina) → lance e NÃO crie cartão de confirmação. Cartões de confirmação de padrão foram apagados.
+- Cartão do kit de filtros O.S. 791 (R$ 135 ÷ 3 = R$ 45 cada) já respondido – faça.
+- Você não tem escrita no repositório: não tente push. Escreva sugestões de regra no quadro; o Claude aplica aqui.
+- Faltam: ~11 avulsos (~R$ 196), Brazilian 1098 → O.S. 787, KM 794/805, Lourdes 285 (comissão Laertes 804), S8 2.024 (O.S. 793), Jaquelyne 1.270. JCT R$ 350: procure a O.S. da JCT Motors no UC/LetsBot (cliente JCT) antes de perguntar.
+
 ## 🎯 CAIXA 19/12 BATEU ✅ (UC R$ 1.083,30 = MP R$ 973,98 + cofrinho R$ 109,32). AGORA SÓ CONVERSÃO.
 Cada rodada: 1) confira em 2 min que o caixa continua batendo (Pix novos → conta a pagar baixada); 2) o RESTO da rodada é conversão dos avulsos de dezembro, do maior para o menor, meta ≥ 20 por rodada. Rodada com 0 conversões não é aceitável. Fornecedor sem cadastro (lava-car, Suhai, Fabrisul) → cadastre e converta. FATURA DO CARTÃO (5387, 5389, 5400…): o pagamento da fatura NÃO vira despesa (seria dobro). Fica como transferência MP → cartão. Em troca, cada COMPRA da fatura de dezembro tem que estar em contas a pagar (Júnior: "somente o cartão já dá 4"). Confira a fatura item a item e lance o que faltar.
 AVULSOS GRANDES: DH Pilon, Marlene, Booster e Christian (5393/5391/5396/5398) JÁ SÃO de contas a pagar (1794/1793/1796/1797) – correto não converter (obrigada por conferir). Compass/Nina R$ 5.000 (5380) espera o Júnior. Retiradas (Katia, Andrei, Rudegon, Sutiro, Elcio, Oraci) não se convertem.
