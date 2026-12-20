@@ -18,7 +18,7 @@ RESPOSTAS JÁ DADAS NO PAINEL E AINDA NÃO EXECUTADAS – faça TODAS nesta roda
 6. Ordens de O.S. – respondido "a que é pra abrir outra é da Mohave; a BMW foi finalizada e entregue (pode fechar)": FECHAR 781 BMW X5; abrir O.S. nova de diagnóstico (Laertes, sem valor) para a MOHAVE, não para a BMW; CANCELAR 796 Oroch e 784 207; FINALIZAR 802 Onix e a Dodge RAM; FECHAR 797 Tucson como garantia R$ 0.
 7. Anderson 225, Evandro 160, Cassula 57: já respondidos "oficina" em 16/12 – seu plano está certo, não há o que confirmar. Serve Beer 25 e Ztomi 35: lanche oficina (mesmo padrão de "oficina lanche" de 15/12). Referencial 100: combustível oficina. Esses cartões repetidos foram apagados.
 8. Os 4 "grandes pulados" (R$ 18.182,10) já têm resposta (itens 1–3 acima e Vilagge) – converta.
-Só fica pergunta aberta: Pix R$ 285 Lourdes Gipiella.
+9. Pix R$ 285 Lourdes Gipiella (19/12) – Júnior respondeu no chat 20/12 "Isso": É a comissão do Laertes na O.S. 804. Lance/ajuste como comissão Laertes O.S. 804 (conta a pagar baixada). Nenhuma pergunta aberta.
 
 ## 🎯 CAIXA 19/12 BATEU ✅ (UC R$ 1.083,30 = MP R$ 973,98 + cofrinho R$ 109,32). AGORA SÓ CONVERSÃO.
 Cada rodada: 1) confira em 2 min que o caixa continua batendo (Pix novos → conta a pagar baixada); 2) o RESTO da rodada é conversão dos avulsos de dezembro, do maior para o menor, meta ≥ 20 por rodada. Rodada com 0 conversões não é aceitável. Fornecedor sem cadastro (lava-car, Suhai, Fabrisul) → cadastre e converta. FATURA DO CARTÃO (5387, 5389, 5400…): o pagamento da fatura NÃO vira despesa (seria dobro). Fica como transferência MP → cartão. Em troca, cada COMPRA da fatura de dezembro tem que estar em contas a pagar (Júnior: "somente o cartão já dá 4"). Confira a fatura item a item e lance o que faltar.
