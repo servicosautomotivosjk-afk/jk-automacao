@@ -20,6 +20,13 @@ RESPOSTAS JÁ DADAS NO PAINEL E AINDA NÃO EXECUTADAS – faça TODAS nesta roda
 8. Os 4 "grandes pulados" (R$ 18.182,10) já têm resposta (itens 1–3 acima e Vilagge) – converta.
 9. Pix R$ 285 Lourdes Gipiella (19/12) – Júnior respondeu no chat 20/12 "Isso": É a comissão do Laertes na O.S. 804. Lance/ajuste como comissão Laertes O.S. 804 (conta a pagar baixada). Nenhuma pergunta aberta.
 
+## 📋 SEG 21/12 – PRIMEIRA RODADA (10h50) FAZ ANTES DE TUDO (caixa 20/12 bateu R$ 725,73; A CLASSIFICAR = 0; volta ao horário normal):
+1. Brazilian compra 1098: cancelar na O.S. 683 e refazer na O.S. 787 (Grand Scenic João).
+2. KM de saída da 794 e KM de entrada da 805 (Mohave) – pegue com a Ester/LetsBot.
+3. Uber 08/11 R$ 13,94 (4561 × 4903): confira no extrato MP; se for a mesma corrida, estorne a duplicada.
+4. Contas já pagas que ainda estão sem baixa (lista no quadro): dar baixa.
+Continua valendo: caixa MP×UC em TODA rodada; toda saída em contas a pagar; nada em A CLASSIFICAR; nunca repetir pergunta ao Júnior.
+
 ## ✅ RODADA 07h50 20/12 FEZ AS RESPOSTAS. PRÓXIMAS RODADAS:
 - Caixa MP × UC TODA rodada, domingo também (é a 1ª linha da rodada).
 - Brazilian compra 1098 está na O.S. 683 – o Júnior disse Grand Scenic João (O.S. 787): cancele e refaça a compra na 787 (escrituração autorizada).
