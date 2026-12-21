@@ -1,5 +1,7 @@
 # Aviso automático ao cliente (programa 1)
 
+> 🪟 PC: siga também regras/pc-janelas.md (Júnior 21/12) – feche TODAS as abas e a janela que abrir, mesmo se der erro; no começo feche as sobras de rodadas anteriores.
+
 Quando o status de um carro muda no **pátio do Ultra Car**, o cliente recebe uma mensagem da Ester pelo LetsBot.
 
 ## Status que geram aviso

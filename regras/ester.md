@@ -1,5 +1,7 @@
 # ESTER – Atendimento JK (regras das rodadas :03/:23/:43 e da Ester avulsa)
 
+> 🪟 PC: siga também regras/pc-janelas.md (Júnior 21/12) – feche TODAS as abas e a janela que abrir, mesmo se der erro; no começo feche as sobras de rodadas anteriores.
+
 > Este arquivo É a regra da Ester. O Claude (gerente) edita aqui; vale na rodada seguinte.
 > O livro /areas/jk-regras.md continua valendo sobre tudo. Atualizado: 10/12/2026.
 

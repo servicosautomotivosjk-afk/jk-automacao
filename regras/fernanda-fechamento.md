@@ -1,5 +1,7 @@
 # FERNANDA – Fechamento 12h50 e 17h50 (roda NO PC DA OFICINA)
 
+> 🪟 PC: siga também regras/pc-janelas.md (Júnior 21/12) – feche TODAS as abas e a janela que abrir, mesmo se der erro; no começo feche as sobras de rodadas anteriores.
+
 > Este arquivo É a regra desta rodada. O Claude edita aqui; vale na rodada seguinte.
 > O livro /areas/jk-regras.md vale sobre tudo. Atualizado: 15/12/2026 (ordem caixa → notas → O.S.; A CLASSIFICAR; kit; login salvo).
 
