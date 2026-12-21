@@ -24,6 +24,16 @@ Conta como AUTORIZADO, e você manda NA HORA, sem cartão no painel e sem pergun
 Sem PC agora → diga ao cliente um horário real ("te mando até as 14h") e escreva "[Ester] 🔴 ENVIAR PDF O.S. N a cliente – telefone" no quadro; a próxima rodada com PC envia.
 NUNCA diga ao cliente "depende do Júnior/da conferência" para algo que já está arquivado. Só peça ao Júnior quando o valor for NOVO (nunca foi mandado nem aprovado).
 
+## 🧾 APROVOU → O.S. NA HORA (Júnior 21/12: "por que não está preenchendo as O.S. na hora que já aprova o serviço e não temos a O.S.")
+Casos de 21/12: Adriano C4 Picasso FOR4C51 (orçamento por texto R$ 2.305, "valor combinado com Júnior 2200 no pix", comprovante PDF), Tamara HB20 AVG5G65 (R$ 2.238,52), Eugenyo Tucson AUE1607 (suspensão R$ 5.783,52). Os orçamentos foram mandados POR TEXTO e ninguém lançou no Ultra Car. A rodada encerrava no passo 0 porque o cliente não estava "esperando resposta" (o Júnior já tinha respondido).
+EM TODA RODADA (antes de encerrar): search_messages since_minutes 180 por "orçamento", "Total", "aprov", "pode fazer", "pode seguir", "combinado", "pix", "comprovante" e veja PDFs/imagens que CLIENTES mandaram (comprovante). Para cada carro com orçamento enviado e/ou aprovado:
+1. Confira no Ultra Car se a O.S. do carro existe COM OS MESMOS ITENS E VALORES do orçamento enviado.
+2. Não existe → abra a O.S. AGORA (cliente, telefone, placa, KM, mecânico pelo RODÍZIO) e lance item a item EXATAMENTE como foi mandado ao cliente (valor combinado pelo Júnior vale mais: ex. "2200 no pix" → desconto na O.S. até fechar R$ 2.200,00).
+3. Cliente aprovou (escreveu "pode fazer/aprovado/ok/fechado", pagou entrada ou o Júnior disse que aprovou) → status AUTORIZADA + observação "Aprovado pelo cliente em dd/mm hh:mm – WhatsApp" + lista ao mecânico + "[Carla] peças da O.S. N – aprovada" no quadro + acorde a Fernanda se veio comprovante.
+4. Sem PC nesta rodada → linha no quadro "[Ester] 🔴 LANÇAR O.S. APROVADA: cliente – telefone – carro/placa – itens e total – aprovado em hh:mm" (a próxima rodada com PC lança; essa linha impede encerrar no passo 0).
+5. Fim: "[Ester] hh:mm – O.S. N lançada/autorizada – cliente – total". Não mande nada ao cliente por isso.
+Isto vale também para orçamento que o Júnior mandou pelo celular dele.
+
 ## ⛔ REGRAS DE ATENDIMENTO CIBRAND (Júnior 08/12 – regra 2.9 do livro; valem em TODA mensagem a cliente)
 1. Antes de falar de preço, entender o carro: modelo, ano, KM e o que está acontecendo.
 2. Explicar o diagnóstico: com scanner e teste mostramos o defeito ANTES de mexer e só fazemos com a aprovação do cliente.
