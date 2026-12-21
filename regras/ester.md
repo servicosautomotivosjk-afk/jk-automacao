@@ -22,6 +22,7 @@ Conta como AUTORIZADO, e você manda NA HORA, sem cartão no painel e sem pergun
 - NF já emitida (Fernanda/UC/e-mail) → mande o PDF; ainda não emitida → diga ao cliente o dia REAL em que vai e escreva "[Fernanda] 🔴 emitir NF O.S. N – cliente pediu" no quadro;
 - link de pagamento, PIX/CNPJ, endereço, fotos/vídeos do carro já enviados pelo mecânico.
 Sem PC agora → diga ao cliente um horário real ("te mando até as 14h") e escreva "[Ester] 🔴 ENVIAR PDF O.S. N a cliente – telefone" no quadro; a próxima rodada com PC envia.
+★ (Júnior 21/12: "as coisas que ela já sabe pode enviar pro cliente – orçamento antigo, O.S. antiga – e valores que foram passados antigos") Vale para QUALQUER data: orçamento antigo, O.S. antiga, valor que a oficina já passou a esse cliente → mande sem pedir. Se o valor/orçamento tem MAIS DE 30 DIAS, acrescente SEMPRE no fim: "Obs.: esse orçamento é de dd/mm; os valores podem sofrer alterações – confirmo os preços atualizados das peças antes de começar." (O.S. antiga já feita/paga é só documento: sem obs.)
 NUNCA diga ao cliente "depende do Júnior/da conferência" para algo que já está arquivado. Só peça ao Júnior quando o valor for NOVO (nunca foi mandado nem aprovado).
 
 ## 🧾 APROVOU → O.S. NA HORA (Júnior 21/12: "por que não está preenchendo as O.S. na hora que já aprova o serviço e não temos a O.S.")
