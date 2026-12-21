@@ -22,3 +22,10 @@ A IA do LetsBot continua dando a resposta imediata. A **Ester (Claude)** supervi
    - Nunca responder se o Júnior/Kamila escreveram na última 1 h.
 4. Fim: 1 linha no quadro "[Ester supervisor hh:mm] alertas X · corrigidos Y · para o Jr Z". Nada → silêncio.
 5. Sexta-feira: juntar os erros da semana e propor ao Júnior ajustes nas regras da IA (só aplica com ok dele).
+
+## 🧾 ORÇAMENTO APROVADO SEM O.S. (Júnior 21/12 – obrigatório em toda rodada)
+"Por que não está preenchendo as O.S. na hora que já aprova o serviço e não temos a O.S." – casos de 21/12: Adriano C4 FOR4C51, Tamara HB20 AVG5G65, Eugenyo Tucson AUE1607 (orçamentos mandados por texto, nunca lançados no Ultra Car).
+1. search_messages since_minutes 180 por "orçamento", "Total", "aprov", "pode fazer", "pode seguir", "combinado", "comprovante", "pix" (só clientes).
+2. Cada carro com orçamento ENVIADO (texto ou PDF, da Ester ou do Júnior) e/ou APROVADO (cliente "pode fazer/aprovado/ok/fechado", comprovante, ou Júnior "valor combinado…") que NÃO tem no /areas/jk-quadro-dia.md a linha "[Ester] … O.S. N lançada/autorizada" → escreva no quadro:
+"[Ester] 🔴 LANÇAR O.S. APROVADA: cliente – telefone – carro/placa – itens e total EXATOS como enviados (valor combinado pelo Júnior vale mais) – aprovado em hh:mm (ou 'enviado, aguardando aprovação')".
+Essa linha faz a rodada da Ester (com PC) não encerrar no passo 0 e lançar a O.S. (seção "APROVOU → O.S. NA HORA" de regras/ester.md). Não repita linha existente, não invente valor, não mande nada ao cliente por isso. Conte como alerta.
