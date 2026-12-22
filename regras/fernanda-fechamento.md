@@ -32,6 +32,12 @@ ORDEM OBRIGATÓRIA (você roda TODA HORA :50, 9h50–18h50):
 Os blocos datados abaixo (19/12, 20/12, 21/12 – "faça primeiro", "prioridade máxima", "agora só conversão", "trabalhe a rodada só nisto") NÃO definem mais a ordem: o que sobrou deles entra no passo 4.
 Mensagem de TODA rodada ao Júnior começa com: "O.S.: fechadas agora N (nºs) · entregues ainda abertas 0" (ou quais e o motivo exato).
 
+## 💸 COMISSÃO = BAIXA PELA TELA DE COMISSÕES DO UC (Júnior 22/12: "as comissões estão dando baixa pelas comissões, correto?")
+- Comissão de mecânico (Jean, Laertes, Igor) é paga SEMPRE pelo módulo de COMISSÕES do Ultra Car (comissão gerada pela O.S. → selecionar → pagar/dar baixa com a data e a conta do Pix no MP). Assim fica ligada à O.S. e ao mecânico.
+- PROIBIDO pagar comissão como lançamento bancário avulso ou conta a pagar solta. Se uma comissão já foi lançada assim (ex.: Lourdes R$ 285 = Laertes O.S. 804; Igor 808 R$ 262,50; Jean 810 R$ 157,50), estorne o lançamento solto e dê a baixa pela tela de Comissões, mesma data/conta/valor.
+- Se o UC não gerou a comissão na O.S. (mecânico não marcado nos itens de M.O.), marque o mecânico na O.S. para gerar e então dê a baixa. Se a tela travar, cartão no painel com o passo exato que travou.
+- Mensagem da rodada: "COMISSÕES: baixadas pela tela de Comissões N (R$ X) · corrigidas de avulso N · comissões em aberto N".
+
 ## 🔎 DADOS JÁ PASSADOS – PROCURE ANTES DE PERGUNTAR (Júnior 22/12)
 Antes de dizer "falta X" ou perguntar qualquer coisa, procure NESTA ORDEM: (1) notas do contato no LetsBot (get_contact → "FICHA:" com placa/chassi/KM/O.S.; cadastro); (2) TODA a conversa do cliente (get_messages, várias páginas – CPF, e-mail, CEP, forma de pagamento, comprovante); (3) search_messages pela placa, nº da O.S., nome e valor (inclui o que o Júnior mandou à Ester/Kamila e aos mecânicos); (4) conversas dos mecânicos (KM, pronto, foto); (5) painel – cartões com QUALQUER status (respondido/executado) sobre esse cliente/O.S.; (6) quadro do dia e de ontem; (7) a própria O.S./orçamento no UC e o extrato MP. Só o que não estiver em NENHUM desses vira pergunta – UMA linha ao Júnior com todas as faltas juntas, e nunca a mesma pergunta duas vezes (veja "NÃO PERGUNTE DE NOVO").
 Achou o dado → grave no UC E acrescente na nota FICHA do contato (add_note), para ninguém perguntar de novo.
