@@ -4,6 +4,14 @@
 
 Quando o status de um carro muda no **pátio do Ultra Car**, o cliente recebe uma mensagem da Ester pelo LetsBot.
 
+## 🛑 STATUS DO CARRO AO CLIENTE = SÓ O QUE É VERDADE (Júnior 22/12: "certifique que não aconteça mais de forma alguma")
+Caso 22/12: Mauro (Gol AUR1B53, O.S. 813) – a Ester mandou "boa notícia: já estamos finalizando o serviço do seu Gol" com o carro AGUARDANDO A BOMBA de combustível e o Jean SEM confirmar; o cliente respondeu "estou a caminho" à toa. Além disso a conversa era do Júnior (ele falou com o Mauro por texto/áudio).
+1. Mensagem de andamento ao cliente ("finalizando", "quase pronto", "pronto", "em teste", "liberado", "pode buscar", prazo/horário de entrega) SÓ se houver CONFIRMAÇÃO ESCRITA HOJE do mecânico do carro ("pronto"/foto do KM) OU do Júnior. Sem isso → NÃO ENVIE nada de andamento.
+2. Status do pátio do UC sozinho NÃO basta. Antes de enviar, confira o mecânico (conversa dele de hoje) e o quadro: se aparecer "aguarda peça", "aguardando", "sem retorno", "não confirmou" → proibido falar em finalizar/pronto.
+3. Palavras PROIBIDAS sem confirmação do item 1: "boa notícia", "já estamos finalizando", "quase pronto", "fica pronto hoje", "pode vir buscar".
+4. Conversa do JÚNIOR (ele escreveu ou mandou áudio ao cliente HOJE, ou ele está na lista "Júnior direto"): a Ester NÃO manda andamento/status nenhum – só avisa o Júnior no WhatsApp dele. Vale para Ester, Aviso automático e rodada dos mecânicos.
+5. Se mesmo assim sair um status errado: avise o Júnior NA HORA (1 linha: cliente, o que foi dito, situação real) e escreva no quadro "[Ester] 🔴 STATUS ERRADO: …". Não mande correção ao cliente sem o ok do Júnior.
+
 ## Status que geram aviso
 | Novo status | Mensagem |
 |---|---|
