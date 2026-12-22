@@ -10,6 +10,12 @@
 - Valor que o Júnior passar como "preço da peça" para o cliente vale como está (já com margem).
 - Orçamento só vai ao cliente com o ok do Júnior.
 
+## ★ COMO RESPONDER PREÇO (Júnior 22/12)
+1. DIAGNÓSTICO perguntado → R$ 450,00 "a partir de", não cobrado se fizer o serviço aqui (regra CIBRAND).
+2. SERVIÇOS BÁSICOS com valor nesta tabela (ex.: carga de gás em carro popular R$ 250) → passe o valor direto.
+3. PEÇA/ITEM SIMPLES (óleo por litro, filtros, lâmpada, palheta, aditivo, fluido) → passe o ÚLTIMO VALOR DE VENDA ao cliente do MESMO item (mesma marca/especificação): procure nos orçamentos já enviados no WhatsApp (search_messages pelo item, ex.: "Óleo do motor", "5W30", "Selenia") e nas O.S. do Ultra Car; use o mais recente. Ex.: "Óleo do motor Selenia (4 un.) – R$ 396,00" = R$ 99,00 o litro. Nunca passe custo de fornecedor; sem venda anterior → custo × 1,85 (base de cálculo) e avise o Júnior no quadro. Valor com mais de 30 dias → "os valores podem sofrer alterações".
+4. TODO O RESTO (defeito, barulho, luz no painel, câmbio, motor, elétrica, suspensão…) → precisa trazer o carro para analisar: explique o diagnóstico e ofereça 2 horários. Sem valor.
+
 ## PREÇOS (valor final ao cliente, peça + mão de obra)
 Regra: só vale para o carro/motor EXATO da linha. Qualquer diferença → perguntar ao Júnior.
 
