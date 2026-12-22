@@ -15,3 +15,6 @@ b) Para cada O.S. com sinal de saída que no UC ainda NÃO está "Entregue": mud
 c) Grave no quadro o bloco "## LISTA DOS MECÂNICOS dd/mm (UC 7h40)" (substitui o do dia anterior), 1 linha por carro, por mecânico, na ordem de urgência: "Jean: O.S. N carro placa (cliente) – o que falta". Entram SÓ O.S. Aberto/Autorizado/Em execução/Agendado para hoje. NUNCA entram: Finalizado, Entregue, Fechado, Cancelado, ou com sinal de saída. Carro sem O.S. que o mecânico citou nas últimas 48 h → "sem O.S. – (confirmar)".
 d) Atualize também o /areas/jk-mecanicos.md: tire os carros que saíram (1 linha cada em /areas/jk-historico.md).
 (Este passo É uma correção autorizada pelo Júnior – exceção ao item 5.)
+
+## 7. 🔎 FICHA DO VEÍCULO (Júnior 22/12 – chassi pedido várias vezes)
+Para cada O.S. aberta/autorizada que você leu: se o contato do cliente no LetsBot ainda não tem nota "FICHA: … CHASSI …", crie (add_note): "FICHA: placa – marca/modelo/versão – ano – motor – câmbio – CHASSI – KM – O.S. N" com os dados do Ultra Car. Assim o chassi fica disponível sem o PC.
