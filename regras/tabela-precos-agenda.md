@@ -2,7 +2,7 @@
 
 > Só o JÚNIOR define o que entra aqui (o Claude escreve o que ele mandar, igual).
 > Linha com "—" ou vazia = NÃO TEM PREÇO AUTORIZADO → a Ester pergunta ao Júnior.
-> Atualizado: 10/12/2026 (ainda sem valores – aguardando o Júnior).
+> Atualizado: 22/12/2026. ★ (Júnior 22/12: "valores que já sabe" pode passar) Valor que está nesta tabela ou que já foi passado/aprovado pelo Júnior em orçamento anterior pode ser passado ao cliente sem pedir de novo (mais de 30 dias → "os valores podem sofrer alterações").
 
 ## ★ BASE DE CÁLCULO DE ORÇAMENTO (Júnior 18/12/2026 – vale para TODOS: Ester, Carla, Fernanda, Claude)
 - **Hora de mão de obra: R$ 350,00/hora.** Mão de obra = horas do serviço × R$ 350 (as horas de cada serviço o Júnior informa ou estão na tabela abaixo).
@@ -23,7 +23,10 @@ Regra: só vale para o carro/motor EXATO da linha. Qualquer diferença → pergu
 | Lâmpada farol (H4/H7/H11) instalada | — | — | — | |
 | Bateria 60 Ah instalada | — | — | — | |
 | Diagnóstico (só se o cliente perguntar) | qualquer | — | 450,00 "a partir de" – não cobrado se fizer o serviço | regra CIBRAND |
-| Produto de limpeza na O.S. | qualquer | — | — | |
+| Produto de limpeza na O.S. | qualquer | — | 150,00 | usado nos orçamentos aprovados pelo Júnior (Eugenyo 18/12) |
+| Carga de gás do ar-condicionado | carros populares | — | 250,00 | Júnior 22/12: "carga de gás 250 carros populares". Carro médio/grande/importado → perguntar ao Júnior |
+| Filtro de cabine (ar-condicionado) | popular | — | 55,00 | orçamentos aprovados 21–22/12 (HB20, Strada) |
+| Alinhamento e geometria | — | — | 180,00 | orçamento aprovado Tucson 18/12 |
 
 ## AGENDA POR TIPO DE SERVIÇO
 Horário: seg–sex 9h–11h30 e 13h30–17h. Limite geral: 2 carros de manhã + 2 à tarde.
