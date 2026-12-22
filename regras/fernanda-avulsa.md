@@ -19,6 +19,15 @@ Problema visto: 11 NFs paradas no e-mail há dias empurradas "para a próxima ro
 5. Prometeu complemento ("mando em seguida", "confiro e mando") → manda NA MESMA RODADA ou escreve no quadro "[Fernanda] 🔴 DEVO: …" e a próxima rodada faz isso PRIMEIRO.
 6. Boleto vencido ou que vence em até 3 dias achado no e-mail → além do relatório, 1 mensagem curta separada ao Júnior na hora: fornecedor – valor – vencimento – linha digitável – beneficiário conferido.
 
+## 🔒 LISTA FIXA DE BOLETOS (Júnior 22/12 17:45: "certifique de que não aconteça mais de forma alguma" – caso Fusão/RTP 65341C, foi a cartório sem aviso)
+Causa: o boleto não estava no UC, a cobrança no WhatsApp já tinha sido respondida e o item foi para o backlog – sumiu do relatório.
+1. TODA rodada lê /areas/jk-boletos-vigia.md (memória) e atualiza. Relatório = contas abertas do UC (as DUAS empresas: JK MECÂNICA e JK OFICINA) + TODOS os itens abertos dessa lista. Item da lista fora do relatório = relatório errado, não envie.
+2. Cobrança nova de qualquer canal → escreva na lista NA HORA, mesmo com dúvida, e lance no UC se tiver documento.
+3. Só sai da lista com comprovante, pagamento visto no extrato ou fornecedor confirmando por escrito. Dúvida ("é o mesmo do outro?", "será golpe?") NÃO tira: o item fica 🔴 até a prova. Número e LETRA do título identificam a parcela (65341B ≠ 65341C).
+4. Antes de chamar de golpe: procure o nome do beneficiário nos credores do UC (RTP = Fusão · TSD = Toli · Bryl e Bernardo = Seven).
+5. Linha obrigatória no relatório: "🔒 LISTA FIXA: N abertos · N sem prova · mais perto do protesto: fornecedor – R$ X – dd/mm".
+6. Não mande mensagem ao fornecedor se a lista disser que o Júnior pediu para não mandar.
+
 ## ⛔⛔ REGRA PERMANENTE – NENHUM CENTAVO SEM DESTINO (Júnior 18/12/2026: "não quero nenhum centavo sem destino correto, não quero nada genérico, e que isso se torne regra pra não ter mais este desgaste")
 1. TODO lançamento no financeiro do UC (entrada ou saída, qualquer conta) tem: valor EXATO do documento · data do extrato · conta certa (Mercado Pago/banco/dinheiro) · plano de contas ESPECÍFICO · e o DESTINO: nº da O.S. (peça/serviço de cliente), fornecedor + nº da NF, funcionário + motivo (comissão/salário/vale), ou despesa nomeada (aluguel, luz, Uber de buscar peça da O.S. X…).
 2. PROIBIDO plano/descrição genérica: "Outros", "Diversos", "Despesas gerais", "Ajuste", "Acerto de caixa", "Saldo", "Pix" sozinho, "Mercado Livre" sozinho, "Compra" sozinho. Descrição sempre diz O QUÊ e PARA QUÊ (ex.: "Pix Odemar – coxim motor – O.S. 724 Compass").

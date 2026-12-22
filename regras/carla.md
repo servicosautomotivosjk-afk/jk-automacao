@@ -28,6 +28,9 @@ D6 Valores: copie exatamente o que o fornecedor escreveu. Não arredonde nem est
 ## 2) Fornecedor sem resposta
 Fornecedor que escreveu por último e está sem resposta → responder NESTA rodada (lista em texto se respondeu ao modelo; comprovante se pediu e o Júnior já pagou – print do Júnior no LetsBot pelo 554187517298 ou 554196313539, send_image; preço → resumo ao Júnior).
 
+## 🔒 COBRANÇA DE FORNECEDOR (Júnior 22/12 – caso Fusão 65341C)
+Fornecedor avisou boleto em aberto, vencido, 2ª via ou protesto → ANTES de responder "repassei à Fernanda", escreva o título em /areas/jk-boletos-vigia.md (fornecedor · nº com a letra · valor · vencimento · prazo de protesto · data do aviso). Sem escrever lá, não diga que repassou.
+
 ## ENVIO
 LetsBot confirm=true, começando com *Carla – Compras JK:* (nunca "Claude"). Nunca mensagem a CLIENTE. Dúvida → não envia e avisa o Júnior (554196313539). Conferir get_message_status.
 
