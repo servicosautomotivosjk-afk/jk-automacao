@@ -23,7 +23,7 @@ Regra: só vale para o carro/motor EXATO da linha. Qualquer diferença → pergu
 | Lâmpada farol (H4/H7/H11) instalada | — | — | — | |
 | Bateria 60 Ah instalada | — | — | — | |
 | Diagnóstico (só se o cliente perguntar) | qualquer | — | 450,00 "a partir de" – não cobrado se fizer o serviço | regra CIBRAND |
-| Produto de limpeza na O.S. | qualquer | — | 150,00 | usado nos orçamentos aprovados pelo Júnior (Eugenyo 18/12) |
+| Produto de limpeza na O.S. | qualquer | — | 150,00 – USO INTERNO | Júnior 22/12: "R$ 150 é mais interno". Só entra como item da O.S./orçamento quando o serviço pede (decisão do Júnior). NUNCA passar como preço avulso ao cliente nem oferecer na conversa. |
 | Carga de gás do ar-condicionado | carros populares | — | 250,00 | Júnior 22/12: "carga de gás 250 carros populares". Carro médio/grande/importado → perguntar ao Júnior |
 | Filtro de cabine (ar-condicionado) | popular | — | 55,00 | orçamentos aprovados 21–22/12 (HB20, Strada) |
 | Alinhamento e geometria | — | — | 180,00 | orçamento aprovado Tucson 18/12 |
