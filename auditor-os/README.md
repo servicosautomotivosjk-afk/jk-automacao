@@ -6,3 +6,12 @@
 3. Montar o JSON (formato no topo de auditor.py) e rodar `python3 auditor-os/auditor.py os.json`.
 4. (10/12) NÃO mandar mensagem ao Júnior. Gravar 1 bloco no /areas/jk-quadro-dia.md "## AUDITOR hh:mm" (substituir o do dia anterior) com só as pendências 🔴 (máx. 8 linhas). O "Bom-dia do Júnior" das 8h07 junta tudo numa mensagem só.
 5. Não corrige nada sozinho: quem corrige é quem abriu/fecha a O.S. (Ester/Fernanda) seguindo o livro de regras.
+
+## 6. 🚗 LISTA DOS MECÂNICOS + BAIXA DOS ENTREGUES (Júnior 22/12 – obrigatório toda manhã)
+"Por que não está dando baixa nos veículos que estão sendo entregues? Na relação dos mecânicos está se repetindo veículos que já foram entregues (aí os mecânicos ficam perdidos)."
+A lista das 7h47 passa a sair DAQUI (Ultra Car, fonte única) e não mais do /areas/jk-mecanicos.md.
+a) SINAIS DE SAÍDA: no LetsBot, search_messages since_minutes 4320 (72 h) por "entreg", "retirou", "buscou", "levou", "pegou o carro", "liberado", "comissão", "paga" – nas conversas dos mecânicos (Jean 554198052965, Laertes 554195808730, Igor 554196680738), do Júnior (554196313539), da Fernanda (554187517298) e dos clientes. Também conta: linha "[Ester] ENTREGUE …" ou O.S. fechada pela Fernanda no quadro, pagamento final recebido, comissão paga ao mecânico.
+b) Para cada O.S. com sinal de saída que no UC ainda NÃO está "Entregue": mude AGORA no Ultra Car para Entregue (data/hora real do sinal; sem hora → 18:00 do dia) e escreva no quadro "[Auditor] baixa: O.S. N placa – entregue dd/mm (sinal: quem/o quê)". Sem sinal claro, só dúvida → NÃO dá baixa; vai para a lista com "(confirmar se saiu)".
+c) Grave no quadro o bloco "## LISTA DOS MECÂNICOS dd/mm (UC 7h40)" (substitui o do dia anterior), 1 linha por carro, por mecânico, na ordem de urgência: "Jean: O.S. N carro placa (cliente) – o que falta". Entram SÓ O.S. Aberto/Autorizado/Em execução/Agendado para hoje. NUNCA entram: Finalizado, Entregue, Fechado, Cancelado, ou com sinal de saída. Carro sem O.S. que o mecânico citou nas últimas 48 h → "sem O.S. – (confirmar)".
+d) Atualize também o /areas/jk-mecanicos.md: tire os carros que saíram (1 linha cada em /areas/jk-historico.md).
+(Este passo É uma correção autorizada pelo Júnior – exceção ao item 5.)
