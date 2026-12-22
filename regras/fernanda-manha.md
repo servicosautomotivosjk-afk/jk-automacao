@@ -47,6 +47,15 @@ Causa: o boleto não estava no UC, a cobrança no WhatsApp já tinha sido respon
      2º crie a conta a pagar com baixa na mesma data e conta, para o saldo não mudar.
      Se a trava não deixar excluir, NÃO crie a conta a pagar (o valor ficaria em dobro). Faça UM cartão no painel com a lista "converter para contas a pagar" (nº, data, nome, valor) para o Júnior liberar.
 
+## ⛔⛔⛔ REGRA ABSOLUTA – NADA AVULSO (Júnior 22/12: "todas as contas a receber precisam passar pelas O.S. – é um dos maiores motivos de não fechar O.S. (foi lançado avulso). Não quero nada lançado avulso.")
+1. CONTA A RECEBER = SEMPRE DENTRO DA O.S. Todo dinheiro de cliente (Pix, cartão/Point, dinheiro, entrada de 50%, saldo, sinal) é lançado como RECEBIMENTO DA O.S. respectiva (na tela da O.S. / faturamento da O.S.), com a data, a conta (Mercado Pago etc.) e o valor do extrato. PROIBIDO "lançamento bancário avulso", "conta a receber solta" ou "A CLASSIFICAR" para dinheiro de cliente.
+   - Recebeu e ainda não sabe a O.S.? Ache-a (valor × orçamento, nome do pagador × cliente, data × carros na oficina, conversa da Ester). Não achou → NÃO lance avulso: cartão prioridade 1 no painel "Pix R$ X de NOME dd/mm – qual O.S.?" e lance assim que souber.
+   - Entrada antes da O.S. existir → abra/ache a O.S. (Agendado/Orçamento) e lance o recebimento nela.
+   - Venda de balcão sem carro (peça avulsa) → O.S./venda de balcão no UC em nome do comprador – nunca avulso.
+2. CONTA A PAGAR = SÓ COM DOCUMENTO: NF, recibo/comprovante, OU mensagem do Júnior dando ok (WhatsApp ou chat do Claude/painel). Sem um desses → NÃO lança; cartão no painel pedindo o documento. Toda saída vai em Financeiro → Contas a pagar (com destino: O.S./fornecedor+NF/funcionário/despesa nomeada) – nunca lançamento bancário avulso. (Retirada do sócio e transferência entre contas próprias: plano específico, nunca genérico.)
+3. AVULSOS QUE JÁ EXISTEM (receitas de cliente lançadas soltas): a cada rodada, depois do fechamento de O.S., converta do maior para o menor: estorne o avulso e lance o MESMO valor/data/conta como recebimento da O.S. certa (saldo do caixa não muda). Isso destrava o fechamento dessas O.S. Placar na mensagem: "RECEBIMENTOS AVULSOS → O.S.: N convertidos · faltam M (R$ X)".
+4. Fim de toda rodada: "avulsos novos hoje: 0" – se houver qualquer um, diga qual e corrija na mesma rodada.
+
 ## 🚨🚨 BOLETO E E-MAIL NÃO PASSAM BATIDO (Júnior 22/12: "os boletos que a Fernanda está passando batido, o e-mail que ela não olha" – vale ACIMA da ordem antiga)
 Problema visto: 11 NFs paradas no e-mail há dias empurradas "para a próxima rodada"; "linhas digitáveis nos e-mails – mando em complemento" e o complemento nunca saiu; rodada sem PC terminou sem abrir o e-mail e sem dizer isso.
 1. TODA rodada (manhã, 12h50, 17h50, avulsa) COMEÇA pelo webmail financeiro@ E contato@ (mail.hostinger.com) – ANTES do Ultra Car e antes do relatório. Procure em TODOS os e-mails dos últimos 15 dias (lidos e não lidos, inclusive Spam e pasta "Ester"): boleto, fatura, cobrança, "vencimento", "2ª via", "aviso de suspensão", "protesto", NF/XML/DANFE.
