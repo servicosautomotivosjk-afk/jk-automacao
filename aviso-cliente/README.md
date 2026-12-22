@@ -1,5 +1,8 @@
 # Aviso automático ao cliente (programa 1)
 
+> 🧭 REGRA-MÃE: leia e siga regras/os-centro.md (Júnior 22/12 – a O.S. é o centro de tudo; cada etapa com data/hora real; nada de dinheiro fora da O.S.).
+
+
 > 🪟 PC: siga também regras/pc-janelas.md (Júnior 21/12) – feche TODAS as abas e a janela que abrir, mesmo se der erro; no começo feche as sobras de rodadas anteriores.
 
 Quando o status de um carro muda no **pátio do Ultra Car**, o cliente recebe uma mensagem da Ester pelo LetsBot.
