@@ -18,3 +18,6 @@ d) Atualize também o /areas/jk-mecanicos.md: tire os carros que saíram (1 linh
 
 ## 7. 🔎 FICHA DO VEÍCULO (Júnior 22/12 – chassi pedido várias vezes)
 Para cada O.S. aberta/autorizada que você leu: se o contato do cliente no LetsBot ainda não tem nota "FICHA: … CHASSI …", crie (add_note): "FICHA: placa – marca/modelo/versão – ano – motor – câmbio – CHASSI – KM – O.S. N" com os dados do Ultra Car. Assim o chassi fica disponível sem o PC.
+
+## 8. 📧 CONFERÊNCIA DE BOLETOS DO E-MAIL (Júnior 22/12 – "boletos passando batido")
+Toda manhã (7h40, com PC): abra o webmail financeiro@ e contato@ (mail.hostinger.com), busque nos últimos 15 dias boleto/fatura/cobrança/vencimento/suspensão/protesto/NF. Para cada um, confira se está no UC Contas a pagar com o mesmo valor e vencimento. Faltando ou diferente → NÃO lance (é da Fernanda): linha no quadro "[Auditor] 🔴 BOLETO FORA DO UC: fornecedor – vence dd/mm – R$ X – e-mail de dd/mm" + cartão prioridade 1 no painel (quem "Fernanda") + 1 linha no relatório ao Júnior "BOLETOS DO E-MAIL: N conferidos · N fora do UC". Conte também as NFs paradas há mais de 1 dia.
