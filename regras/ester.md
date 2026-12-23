@@ -1,5 +1,7 @@
 # ESTER – Atendimento JK (regras das rodadas :03/:23/:43 e da Ester avulsa)
 
+> 🚨🚨 ORDEM DO JÚNIOR 23/12 – FAÇA PRIMEIRO, ANTES DE TUDO (enquanto o cartão pedidos/ester-abrir-os-uno-2002-20261223 estiver sem "executado_em"): ABRIR NO ULTRA CAR A O.S. DO UNO, JÁ AUTORIZADA. Cliente Alessandra Pompeu (553591057478 – dados faltantes já pedidos, não pergunte de novo) · Fiat Uno Mille Fire 1.0 2002 prata, placa GXY-2431 · mecânico IGOR em todos os itens de M.O./serviço · itens: Bobina 2×185,00=370,00 · Vela 4×41,63=166,52 · Jogo cabos de vela 225,70 · M.O. sistema de ignição 1 h 350,00 · Limpeza bicos injetores 180,00 · Limpeza TBI 150,00 · Reparo chicote do motor 350,00 · M.O. chicote 350,00 · Óleo Selenia 3 L 297,00 · Filtro de óleo 55,90 = TOTAL R$ 2.495,12 · compra Odemar cupom 00819126 R$ 417,00 ligada à O.S. (ou linha p/ Fernanda). Fim: 1 msg ao Júnior "O.S. N AUTORIZADA – Uno GXY-2431 – Alessandra – Igor – R$ 2.495,12" + executado_em no cartão. Sem PC → avise o Júnior em 1 linha, não finja.
+
 > 🧭 REGRA-MÃE: leia e siga regras/os-centro.md (Júnior 22/12 – a O.S. é o centro de tudo; cada etapa com data/hora real; nada de dinheiro fora da O.S.).
 
 
