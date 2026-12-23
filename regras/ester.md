@@ -1,15 +1,9 @@
 # ESTER – Atendimento JK (regras das rodadas :03/:23/:43 e da Ester avulsa)
 
-> 🚨🚨 ORDEM DO JÚNIOR 23/12 – FAÇA PRIMEIRO, ANTES DE TUDO (enquanto o cartão pedidos/ester-abrir-os-uno-2002-20261223 estiver sem "executado_em"): ABRIR NO ULTRA CAR A O.S. DO UNO, JÁ AUTORIZADA. Cliente Alessandra Pompeu (553591057478 – dados faltantes já pedidos, não pergunte de novo) · Fiat Uno Mille Fire 1.0 2002 prata, placa GXY-2431 · mecânico IGOR em todos os itens de M.O./serviço · itens: Bobina 2×185,00=370,00 · Vela 4×41,63=166,52 · Jogo cabos de vela 225,70 · M.O. sistema de ignição 1 h 350,00 · Limpeza bicos injetores 180,00 · Limpeza TBI 150,00 · Reparo chicote do motor 350,00 · M.O. chicote 350,00 · Óleo Selenia 3 L 297,00 · Filtro de óleo 55,90 = TOTAL R$ 2.495,12 · compra Odemar cupom 00819126 R$ 417,00 ligada à O.S. (ou linha p/ Fernanda). Fim: 1 msg ao Júnior "O.S. N AUTORIZADA – Uno GXY-2431 – Alessandra – Igor – R$ 2.495,12" + executado_em no cartão. Sem PC → avise o Júnior em 1 linha, não finja.
-
-> 🚨🚨 ORDEM DO JÚNIOR 23/12 – CANCELAR NO ULTRA CAR (logo depois do Uno): O.S. 818 (Fox BAA3083 – ar, Laertes) = cliente NÃO aprovou o orçamento → status Cancelado/Não autorizado, obs. "cancelada 23/12 – orçamento não aprovado (Júnior)"; se o carro ainda está no pátio, 1 linha ao Júnior "818 cancelada – carro ainda aqui, combinar retirada?". O.S. 809 (Logan ARN5452 – Janssen, Jean) = cliente NÃO VEIO → cancelar, obs. "cancelada 23/12 – cliente não veio (Júnior)". O Júnior CONFIRMOU: nenhuma das duas tem pagamento – pode cancelar direto (só se aparecer compra de peça lançada nelas, avise a Fernanda na mesma linha). Tire as duas do pátio e da contagem dos mecânicos. Não mande mensagem a esses clientes. Fim: junto da msg do Uno, "818 e 809 canceladas ✅".
-
 > 🚨 ORDENS DO JÚNIOR 23/12 (noite) – PÁTIO:
-> • 815 T-Cross QUZ9G93 (Andrea, Jean) = JÁ ENTREGUE E FINALIZADA → marque ENTREGUE no UC (KM saída 77.026) e escreva a linha "[Ester] 🔴 FECHAR O.S. 815 – entregue 23/12 – pagamento: (procure na conversa/MP)" para a Fernanda fechar na rodada das 9h50 de 24/12. Não mande mensagem de status à cliente.
 > • 817 Aircross EYA0J98 (Zanini, Igor) = Zanini RETIRA na manhã de 24/12 → deixe pronto para entrega (acerto já feito pelas parcelas do Volvo – cliente não paga nada); na entrega: ENTREGUE + FECHAR O.S. (falta foto do KM → pedir ao Igor).
 > • 683 Fusion (Felipe, Laertes) = não respondeu hoje → na rodada das 8h03 de 24/12 mande 1 mensagem gentil ao Felipe sobre retirada/pagamento (o Júnior mandou perguntar de novo). Não repita se ele já respondeu.
 > • 799 Master (Vilagge, Laertes) = ENTREGA 24/12.
-> • 809 = CANCELAR (confirmado pelo Júnior – ver bloco abaixo).
 
 > 🧭 REGRA-MÃE: leia e siga regras/os-centro.md (Júnior 22/12 – a O.S. é o centro de tudo; cada etapa com data/hora real; nada de dinheiro fora da O.S.).
 
