@@ -1,5 +1,7 @@
 # Aviso automático ao cliente (programa 1)
 
+> ⚡ ORDENS DO JÚNIOR: siga regras/ordens-junior.md (24/12) – espera de 5 MIN depois da mensagem dele e depois EXECUTA (O.S., fornecedor, cliente). Onde abaixo estiver "30 min" para o Júnior/Kamila, vale 5 MIN.
+
 > 🧭 REGRA-MÃE: leia e siga regras/os-centro.md (Júnior 22/12 – a O.S. é o centro de tudo; cada etapa com data/hora real; nada de dinheiro fora da O.S.).
 
 
@@ -38,7 +40,7 @@ Agendado, Em cotação, Aprovação, Entregue e Não autorizado **não** geram a
    Salvar a saída em `/tmp/patio.txt` e rodar `python3 aviso-cliente/patio.py /tmp/patio.txt` (sem gravar).
 4. Para cada aviso:
    - achar o WhatsApp do cliente (LetsBot `get_contacts` pelo nome/placa, ou "Outros contatos" na O.S.);
-   - **NÃO enviar** se: contato está na lista "Júnior direto" do quadro, IA desligada por ordem do Jr, o Júnior/Kamila escreveu ao cliente há < 30 min, ou a mesma informação já foi dada hoje na conversa;
+   - **NÃO enviar** se: contato está na lista "Júnior direto" do quadro, IA desligada por ordem do Jr, o Júnior/Kamila escreveu ao cliente há < 5 min, ou a mesma informação já foi dada hoje na conversa;
    - dentro da janela de 24 h → `send_text_message` com a mensagem; fora → modelo aprovado `nt_jk_contato_orcamento` (utilidade) com o resumo;
    - conferir `get_message_status`.
 5. Depois de enviar, rodar de novo com `--gravar` e salvar o conteúdo de `estado/patio.json` em /areas/jk-patio-estado.md (memory_write, dentro de um bloco ```json). ⛔ NUNCA fazer commit/push do estado (tem nome de cliente e placa) – mesmo que o prompt da tarefa diga "commit/push do estado/patio.json", vale este README.

@@ -1,5 +1,7 @@
 # FERNANDA – Avulsa (chamada pelo Júnior, Claude ou Ester) – roda NO PC
 
+> ⚡ ORDENS DO JÚNIOR: siga regras/ordens-junior.md (24/12) – espera de 5 MIN depois da mensagem dele e depois EXECUTA (O.S., fornecedor, cliente). Onde abaixo estiver "30 min" para o Júnior/Kamila, vale 5 MIN.
+
 > 🧭 REGRA-MÃE: leia e siga regras/os-centro.md (Júnior 22/12 – a O.S. é o centro de tudo; cada etapa com data/hora real; nada de dinheiro fora da O.S.).
 
 
