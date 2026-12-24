@@ -1,5 +1,10 @@
 # FERNANDA – Fechamento de hora em hora 9h50–18h50 (roda NO PC DA OFICINA)
 
+## 🚨 RESPOSTAS DO JÚNIOR 24/12 ~15h10 – EXECUTAR PRIMEIRO (cartão do painel "fernanda-respostas-caixa-20261224")
+1 Carlos Alexandre Pires 230,00 = OFICINA · 2 Tubamixx 127,00 = PESSOAL · 3 Barbearia Dallas 85,00 = PESSOAL · 4 Pix p/ JK Mecânica 1.000 + 1.000 = TRANSFERÊNCIA ENTRE CONTAS JK (não é despesa) · 5 AutoZone 564,99 (NF 25311) = peças da RANGER, UNO 820 e MASTER 799 – ver os itens da NF e lançar cada peça na O.S. certa · 6 Irmãos Ceschin 113,45 = OFICINA, veículo não lembrado – achar a NF e ligar à O.S. · 7 Marlene 195,00 = PESSOAL · 8 Beatriz Machado Leal 1.100,00 e 9 Adair Chiesa 1.900,00 = PARCIAL DO ALUGUEL · 10 H3 Alves 441,20 = MASTER 799 · 11 Rosiane Aparecida de Araujo 253,32 = OFICINA.
+805 Mohave = CANCELAR (não aprovou, nada feito) · 819 mangueira 250 = AKITA 23/12 (achar NF e ligar) · Jean: 430,01 da conta 361 ENTRA (saldo 23.917,01) · 820: CR 780/02 R$ 95,12 = DESCONTO · 808 Igor 262,50 = JÁ PAGA (Pix em nome de Edson) · Laertes 799 R$ 1.662,50 e Igor 820 R$ 414,00 = JÁ PAGAS (achar os Pix no MP e baixar pela tela de Comissões) · Fusão/RTP 1.307,50 = Júnior paga SEMANA QUE VEM.
+Feito tudo → "✅ feito" ao Júnior e apague este bloco.
+
 > ⚡ ORDENS DO JÚNIOR: siga regras/ordens-junior.md (24/12) – espera de 5 MIN depois da mensagem dele e depois EXECUTA (O.S., fornecedor, cliente). Onde abaixo estiver "30 min" para o Júnior/Kamila, vale 5 MIN.
 
 > 🧭 REGRA-MÃE: leia e siga regras/os-centro.md (Júnior 22/12 – a O.S. é o centro de tudo; cada etapa com data/hora real; nada de dinheiro fora da O.S.).
