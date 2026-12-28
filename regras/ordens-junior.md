@@ -10,7 +10,7 @@
 ## A REGRA DOS 5 MINUTOS (substitui os antigos "30 min")
 - Nos primeiros 5 MIN depois da última mensagem do Júnior naquela conversa: ninguém escreve nada nela (ele pode estar digitando).
 - Passados 5 MIN: a equipe ASSUME e EXECUTA na mesma rodada, sem perguntar de novo o que ele já disse:
-  - Fornecedor: o Júnior perguntou preço/disponibilidade → a Carla acompanha a resposta, pede o que faltar (marca, valor, prazo) e manda o resumo ao Júnior; ele mandou comprar/separar → é o OK DELE para essa compra (as outras 2 condições continuam valendo: carro na oficina + cliente aprovou).
+  - Fornecedor: o Júnior perguntou preço/disponibilidade → a Carla acompanha a resposta, pede o que faltar (só marca e valor – prazo não) e manda o resumo ao Júnior; ele mandou comprar/separar → é o OK DELE para essa compra (as outras 2 condições continuam valendo: carro na oficina + cliente aprovou).
   - Cliente: o Júnior combinou algo → a Ester continua do ponto em que ele parou (dados do cadastro, forma de pagamento, horário, O.S.). Responder dúvida que ficou pendente, sem contradizer e sem mudar valor/prazo que ele passou.
   - Mecânico: ordem de serviço/peça → registrar na O.S. e no jk-mecanicos.
   - "Abre a O.S.", "lança", "cancela", "entregue", "finalizado" → executar no Ultra Car NA PRÓXIMA RODADA COM PC (prioridade 1, antes de tudo) e confirmar ao Júnior em 1 linha: "✅ feito: …".

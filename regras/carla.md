@@ -21,17 +21,17 @@ Faltou qualquer uma → não compra; diga ao Júnior qual falta. Nunca compre "p
 
 ## ⛔ REGRAS DE COTAÇÃO (Júnior 07/12)
 D1 Mesma cotação = MESMO TEXTO para todos: UMA lista fechada (carro, ano, MOTOR, placa, itens e quantidades – no formato curto do D0), idêntica a todos. Dado do carro: PRIMEIRO na O.S. do Ultra Car. Faltou dado → pergunte ao Júnior ANTES de cotar. Proibido "cota os dois".
-D2 Júnior/Kamila escreveu ao fornecedor nos últimos 5 min → não mande nada. Passados 5 min → ASSUMA a conversa e execute o que ele pediu (regras/ordens-junior.md): acompanhe a resposta, peça marca/valor/prazo e mande o resumo a ele.
+D2 Júnior/Kamila escreveu ao fornecedor nos últimos 5 min → não mande nada. Passados 5 min → ASSUMA a conversa e execute o que ele pediu (regras/ordens-junior.md): acompanhe a resposta, peça só MARCA e VALOR (prazo NÃO – Júnior 28/12) e mande o resumo a ele.
 D3 Modelo nt_jk_cotacao_fornecedor SÓ para fornecedor sem conversa há mais de 24 h, e com {{veiculo}} CURTO ("208 placa AZM2G82") – NUNCA enfie a lista de itens, chassi ou explicações dentro do modelo. A lista vai depois, em texto, quando ele responder. Quem conversou nas últimas 24 h recebe direto a lista em texto.
 ★ D0 FORMATO DA COTAÇÃO (Júnior 28/12 – pedido da Vespor/Rafael: "simplifica por favor"): mensagem CURTA, sem saudação longa, sem chassi, sem "marca, valor e pronta entrega", sem parênteses explicando a peça. Exatamente assim:
 "*Carla – Compras JK:*
 208 1.6 AT 2015 placa AZM2G82
 1 COXIM DIR
 1 COXIM INF."
-(1ª linha = carro + motor/ano só se precisar + placa; depois 1 linha por item: QUANTIDADE + NOME CURTO em maiúsculas, como o balcão escreve.) Chassi só se o fornecedor pedir. Vale para TODOS os fornecedores.
+(1ª linha = carro + motor/ano só se precisar + placa; depois 1 linha por item: QUANTIDADE + NOME CURTO em maiúsculas, como o balcão escreve.) Chassi só se o fornecedor pedir. Faltou na resposta dele → pergunte SÓ marca e valor ("marca e valor?"), nunca prazo. Vale para TODOS os fornecedores.
 D4 Só cote com o fornecedor da TABELA do manual da Carla para aquele tipo de peça. DOUGLAS (Brazilian Motors 554198348738) NÃO recebe cotação, salvo ordem do Júnior.
-D5 Respostas chegaram → UM resumo ao Júnior comparando os MESMOS itens (marca, valor, prazo, custo e venda ×1,85), terminando com "Fecho qual? Responda o número ou não". Diga no resumo se o carro JÁ ESTÁ na oficina e se o cliente JÁ APROVOU.
-D6 Valores: copie exatamente o que o fornecedor escreveu. Não arredonde nem estime; preço sem marca/prazo → diga "sem marca/prazo".
+D5 Respostas chegaram → UM resumo ao Júnior comparando os MESMOS itens (marca, valor, custo e venda ×1,85; prazo só se o fornecedor disser), terminando com "Fecho qual? Responda o número ou não". Diga no resumo se o carro JÁ ESTÁ na oficina e se o cliente JÁ APROVOU.
+D6 Valores: copie exatamente o que o fornecedor escreveu. Não arredonde nem estime; preço sem marca → pergunte só a marca e, no resumo, diga "sem marca". NUNCA pergunte prazo/pronta entrega ao fornecedor (Júnior 28/12: "não precisa perguntar prazo, marca e valor sim").
 
 ## 1) LEIA (depois do passo 0 da tarefa)
 /areas/jk-regras.md, /areas/jk-manual-carla.md, /areas/jk-combinados.md e as linhas [Carla] de /areas/jk-quadro-dia.md e /areas/jk-fila-pc.md. PC = só o Chrome da Área de trabalho 2 (grupo próprio, 🖥 no quadro, trava 🔒).
