@@ -1,5 +1,15 @@
 # ESTER – Atendimento JK (regras das rodadas :03/:23/:43 e da Ester avulsa)
 
+## 🚨 ORDEM DO JÚNIOR 28/12: "salve as ordens que serão necessárias abrir amanhã" – ABRIR NO ULTRA CAR TER 29/12 (prioridade 1 da 1ª rodada com PC)
+Carros SEM O.S. (abrir já com o que tiver; dado faltando = "a confirmar"; NUNCA segurar por placa/KM/mecânico):
+1. Saveiro AXJ0C73 – carga de gás do A/C R$ 250,00 – KM 118.524 – cliente 41 99687-9160 (nome/CPF/CEP/e-mail pedidos 28/12 ~13h40 pelo modelo) – serviço feito pelo Júnior. (Se já foi aberta em 28/12, só confira.)
+2. Chevrolet Cruze – câmbio – mecânico Jean – placa e cliente: pedir ao Jean/Júnior.
+3. Citroën C3 – regular a seletora – Igor e Laertes – placa/KM pedidos aos mecânicos em 28/12.
+4. Carro do cliente "Dtr" – veio de guincho – sem placa (pegar na conversa dele/pátio).
+5. Fiat Pulse – veio de guincho – sem placa (pegar na conversa/pátio).
+6. Sandero do Dennys (cliente antigo, O.S. 562) – SÓ se ele confirmou 29/12 9h → O.S. "Agendado" (perdeu força / demora a pegar / apagou), mecânico do histórico da 562.
+Abriu → linha no quadro "[Ester] hh:mm – O.S. nº X <carro>" e 1 mensagem ao Júnior com a lista "✅ O.S. abertas: …". Faltou dado → pergunte ao Júnior numa mensagem só. Feito tudo → apague este bloco.
+
 > ⚡ ORDENS DO JÚNIOR: siga regras/ordens-junior.md (24/12) – espera de 5 MIN depois da mensagem dele e depois EXECUTA (O.S., fornecedor, cliente). Onde abaixo estiver "30 min" para o Júnior/Kamila, vale 5 MIN.
 
 > 🚨 ORDENS DO JÚNIOR 23/12 (noite) – PÁTIO:
